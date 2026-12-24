@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Antigravity Lang</title><link rel="stylesheet" href="style.css">
+<script defer src="dictionary.js"></script><script defer src="view.js"></script>
+</head><body>
+<div id="intro" aria-hidden="true" dir="ltr"><div class="flight"></div>Antigravity Lang</div>
+<main>
+<header><span class="brand"><img src="icon.png" width="48" height="48" alt=""></span><h1>Antigravity Lang</h1>
+<div class="actions"><button id="pin" aria-pressed="false" hidden></button><button id="about"></button><button id="support" dir="ltr"><img alt="" src="kofi.png" width="21" height="17">Ko-fi</button></div></header><p id="supportUrl" hidden dir="ltr">https://ko-fi.com/I4B52D1290</p>
+<div class="card">
+<div class="bar"><label><strong id="language"></strong><button id="lang" aria-haspopup="dialog"></button></label><small id="coverage" dir="ltr"></small></div>
+<p id="tip"></p>
+<div class="finder"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg>
+<input id="q" type="search" dir="auto" autocomplete="off" spellcheck="false" maxlength="300" autofocus>
+<kbd id="hotkey">Ctrl K</kbd></div>
+</div>
+<nav><button id="all" aria-pressed="true"></button><button id="stars" aria-pressed="false"></button><small id="count" aria-live="polite"></small></nav>
+<div id="list"></div>
+</main>
+<dialog id="picker" aria-labelledby="pickerTitle">
+<div class="sky"><div><h2 id="pickerTitle"></h2><small id="recommend"></small></div><button class="exit" type="button">×</button></div>
+<div id="choices"></div><small id="progress" dir="ltr"></small>
+</dialog>
+<dialog id="info" aria-labelledby="heading">
+<div class="sky"><div><h2 id="heading"></h2><small id="build" dir="ltr"></small></div><button class="exit" id="close" type="button">×</button></div>
+<div class="tabs" role="tablist">
+<button id="overview" aria-controls="general"></button><button id="terms" aria-controls="policy"></button>
+<button id="license" aria-controls="full"></button><button id="third" aria-controls="credits"></button>
+</div>
+<div class="sheet">
+<section id="general">
+<section id="client" hidden><h3 id="location"></h3>
+<p id="status" role="status" dir="auto"></p><div class="actions"><button id="detect"></button><button id="pick"></button></div></section>
+<h3 id="help"></h3><p id="instructions"></p>
+<div class="shortcuts"><kbd id="keySearch" dir="ltr"></kbd><span id="searchLabel"></span>
+<kbd id="keyLang" dir="ltr"></kbd><span id="langLabel"></span></div>
+<p dir="ltr">© 2026 AXZEN (@happy-games)<br>https://github.com/happy-games/antigravity-lang</p>
+<div class="donate"><img src="kofi-qr.png" width="123" height="123" alt="AXZEN · Ko-fi QR">
+<div><strong id="supportLabel"></strong><button id="coffee" dir="ltr"><img src="kofi.png" width="22" height="18" alt="">Ko-fi · AXZEN</button>
+<small dir="ltr">https://ko-fi.com/I4B52D1290</small></div></div>
+</section>
+<section id="policy" hidden><p id="risk"></p><span dir="ltr">https://antigravity.google/terms/</span>
+<p id="scope"></p><p id="credit"></p><p id="limits"></p></section>
+<section id="full" hidden><pre id="original" lang="zh-CN" dir="ltr"></pre></section>
+<section id="credits" hidden><p id="notices"></p></section>
+</div></dialog></body></html>

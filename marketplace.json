@@ -1,0 +1,1157 @@
+[
+  {
+    "id": "chrome-devtools-plugin",
+    "name": "Chrome DevTools",
+    "category": "使用 Google 开发",
+    "en": "Reliable automation, in-depth debugging, and performance analysis in Chrome using Chrome DevTools and Puppeteer",
+    "zh": "使用 Chrome DevTools 和 Puppeteer 在 Chrome 中执行自动化任务、深入调试并分析性能。"
+  },
+  {
+    "id": "android-cli-plugin",
+    "name": "Android CLI",
+    "category": "使用 Google 开发",
+    "en": "Core tools and knowledge required to develop for Android.",
+    "zh": "提供 Android 开发所需的核心工具和知识。"
+  },
+  {
+    "id": "gemini-api",
+    "name": "Gemini API",
+    "category": "使用 Google 开发",
+    "en": "Build applications and shell workflows with the Gemini Interactions API, Decisions API, Live API, Genie 4 interactive worlds, and Gemini API CLI, including text, image, video, speech, and music generation, managed agents, and real-time multimodal streaming.",
+    "zh": "使用 Gemini Interactions、Decisions、Live API、Genie 4 交互世界和 Gemini API CLI 构建应用与命令行工作流。支持生成文本、图像、视频、语音和音乐，以及托管智能体和实时多模态流式传输。"
+  },
+  {
+    "id": "google-antigravity-sdk",
+    "name": "Google Antigravity SDK",
+    "category": "使用 Google 开发",
+    "en": "Using the Google Antigravity Python SDK to build AI agents",
+    "zh": "使用 Google Antigravity Python SDK 构建 AI 智能体。"
+  },
+  {
+    "id": "modern-web-guidance-plugin",
+    "name": "Modern Web Guidance",
+    "category": "使用 Google 开发",
+    "en": "Keep your coding agent up to date with the latest web best practices.",
+    "zh": "让编程智能体掌握最新的 Web 开发最佳实践。"
+  },
+  {
+    "id": "firebase",
+    "name": "Firebase",
+    "category": "使用 Google 开发",
+    "en": "Prototype, build & run modern apps that users love with Firebase's backend, AI, and operational infrastructure.",
+    "zh": "借助 Firebase 的后端、AI 和运维基础设施，快速制作原型、构建并运行用户喜爱的现代应用。"
+  },
+  {
+    "id": "data-agent-kit-plugin",
+    "name": "Data Agent Kit",
+    "category": "使用 Google 开发",
+    "en": "This plugin provides a specialized suite of skills for data engineers and database practitioners working on Google Cloud. It acts as an expert assistant, allowing you to use natural language prompts in your preferred coding agent to architect complex data pipelines, transform data with dbt, write Spark and BigQuery SQL notebooks, and orchestrate end-to-end workflows across GCP's data ecosystem.",
+    "zh": "为 Google Cloud 数据工程师和数据库从业者提供专用技能。在编程智能体中用自然语言设计复杂数据管道、通过 dbt 转换数据、编写 Spark 和 BigQuery SQL 笔记本，并编排跨 Google Cloud 数据服务的端到端工作流。"
+  },
+  {
+    "id": "flutter",
+    "name": "Dart and Flutter",
+    "category": "使用 Google 开发",
+    "en": "Official plugin for Dart and Flutter that installs Flutter/Dart Skills, Rules, Custom Agents, and Dart MCP server for building natively compiled, visually stunning applications for mobile, web, desktop, and embedded devices from a single codebase",
+    "zh": "Dart 和 Flutter 官方插件，提供开发技能、规则、自定义智能体和 Dart MCP 服务器。使用同一套代码为移动端、网页、桌面端和嵌入式设备构建可原生编译的应用。"
+  },
+  {
+    "id": "google_maps_platform",
+    "name": "Google Maps Platform",
+    "category": "使用 Google 开发",
+    "en": "Integration skill and tools for Google Maps Platform APIs",
+    "zh": "提供集成 Google Maps Platform API 的技能和工具。"
+  },
+  {
+    "id": "google-developer-knowledge",
+    "name": "Google Developer Knowledge",
+    "category": "使用 Google 开发",
+    "en": "Search and retrieve official documentation across Google Cloud, Gemini, Android, Firebase, Flutter, and Web. Requires Google Cloud credentials (ADC) or an API key.",
+    "zh": "搜索和查阅 Google Cloud、Gemini、Android、Firebase、Flutter 和 Web 官方文档。需要 Google Cloud 应用默认凭据（ADC）或 API 密钥。"
+  },
+  {
+    "id": "google-cloud-developer",
+    "name": "Google Cloud Developer",
+    "category": "使用 Google 开发",
+    "en": "Build, deploy, and manage Google Cloud with gcloud CLI safety, IAM/ADC authentication, project onboarding, and grounded docs. Includes Developer Knowledge MCP and on-demand skills for Cloud Run, GKE, BigQuery, Gemini platform, and more.",
+    "zh": "构建、部署和管理 Google Cloud 应用。提供 gcloud CLI 安全操作、IAM/ADC 身份验证、项目入门和文档支持，包含 Developer Knowledge MCP 以及 Cloud Run、GKE、BigQuery 和 Gemini 等按需技能。"
+  },
+  {
+    "id": "egm",
+    "name": "Elephant-Goldfish Model",
+    "category": "使用 Google 开发",
+    "en": "Develop ideas with context and review documents with fresh eyes.",
+    "zh": "结合上下文完善想法，再从全新视角审阅文档。"
+  },
+  {
+    "id": "google-health-developer",
+    "name": "Google Health Developer",
+    "category": "使用 Google 开发",
+    "en": "Search and retrieve Google Health API documentation and Android Health Connect guides via the Health Developer MCP server.",
+    "zh": "通过 Health Developer MCP 服务器搜索和查阅 Google Health API 文档及 Android Health Connect 指南。"
+  },
+  {
+    "id": "google-home-developer",
+    "name": "Google Home Developer",
+    "category": "使用 Google 开发",
+    "en": "Search official Google Home, Matter, and OpenThread documentation and query Cloud-to-cloud user feedback integration diagnostics through the Google Home Developer MCP server.",
+    "zh": "通过 Google Home Developer MCP 服务器搜索 Google Home、Matter 和 OpenThread 官方文档，并查询云到云集成的用户反馈诊断信息。"
+  },
+  {
+    "id": "stitch",
+    "name": "Stitch Design",
+    "category": "使用 Google 开发",
+    "en": "AI design agent & live 2D canvas in Antigravity: turn prompts or running apps into UI screens, design systems (DESIGN.md), 16:9 decks, visual boards, and frontend code.",
+    "zh": "在 Antigravity 中使用 AI 设计智能体和实时二维画布，将提示词或运行中的应用转化为界面、设计系统（DESIGN.md）、16:9 演示文稿、视觉看板和前端代码。"
+  },
+  {
+    "id": "scientific-literature",
+    "name": "Scientific Literature",
+    "category": "科学",
+    "en": "Search, synthesize, and review scientific literature, clinical trials, and preprints.",
+    "zh": "检索、汇总和评阅科学文献、临床试验资料与预印本。"
+  },
+  {
+    "id": "science-overview",
+    "name": "Science Overview",
+    "category": "科学",
+    "en": "Antigravity for science highlights, and an overview of the main science plugins.",
+    "zh": "介绍 Antigravity 在科研中的主要功能及常用科研插件。"
+  },
+  {
+    "id": "genomics",
+    "name": "Genomics",
+    "category": "科学",
+    "en": "AlphaGenome and major genetics databases to analyze DNA variants, gene regulation, and links between genes and disease.",
+    "zh": "利用 AlphaGenome 和主要遗传学数据库分析 DNA 变异、基因调控以及基因与疾病的关联。"
+  },
+  {
+    "id": "structural-biology",
+    "name": "Structural Biology",
+    "category": "科学",
+    "en": "Tools to analyze protein sequence, structure, function, interactions, and pathways.",
+    "zh": "分析蛋白质序列、结构、功能、相互作用及相关通路。"
+  },
+  {
+    "id": "chemistry",
+    "name": "Chemistry",
+    "category": "科学",
+    "en": "Tools to work with molecules, their properties, and the data associated with them.",
+    "zh": "处理分子、分子性质及相关数据。"
+  },
+  {
+    "id": "mass-spectrometry",
+    "name": "Mass Spectrometry",
+    "category": "科学",
+    "en": "Collection of tools for tandem mass spectrometry (MS/MS) analysis, including spectrum preprocessing, GNPS and MoNA spectral library search, SIRIUS formula prediction, and MetFrag and MAGMa fragment annotation.",
+    "zh": "串联质谱（MS/MS）分析工具集，支持谱图预处理、GNPS 与 MoNA 谱库检索、SIRIUS 分子式预测，以及 MetFrag 和 MAGMa 碎片标注。"
+  },
+  {
+    "id": "earth-science",
+    "name": "Earth Science",
+    "category": "科学",
+    "en": "Collection of tools for earth science analysis, including AlphaEarth Foundations satellite embeddings, Earth Engine geospatial workflows, and the interactive AlphaEarth Viewer.",
+    "zh": "地球科学分析工具集，涵盖 AlphaEarth Foundations 卫星影像嵌入、Earth Engine 地理空间工作流和交互式 AlphaEarth Viewer。"
+  },
+  {
+    "id": "notion",
+    "name": "Notion",
+    "category": "效率与项目管理",
+    "en": "Connect Antigravity to your Notion workspace with the Notion MCP server, plus skills for research, documentation, meeting prep, specs, trackers, and project updates.",
+    "zh": "通过 Notion MCP 服务器连接工作区，使用配套技能进行调研、编写文档、准备会议、拟定规范、跟踪任务和更新项目。"
+  },
+  {
+    "id": "linear",
+    "name": "Linear",
+    "category": "效率与项目管理",
+    "en": "The product development system for teams and agents. Manage issues, projects, and documents across your Linear workspace from Antigravity.",
+    "zh": "直接在 Antigravity 中管理 Linear 工作区里的问题、项目和文档，让团队与智能体协作开发产品。"
+  },
+  {
+    "id": "atlassian-twg-cli",
+    "name": "Atlassian Teamwork Graph CLI",
+    "category": "效率与项目管理",
+    "en": "Teamwork Graph CLI is Atlassian's agent-first interface to your entire work context: Jira issues, Confluence pages, Bitbucket PRs, along with your connected third-party data sources. Purpose-built for coding agents like Antigravity (terminal or desktop), and powered by Atlassian's context graph. Try: \"draft a Jira issue from this PR and link it to the epic.\" Run /twg-setup after install to connect Atlassian Teamwork Graph CLI to Antigravity.",
+    "zh": "通过 Atlassian 的 Teamwork Graph CLI 让编程智能体访问 Jira 工单、Confluence 页面、Bitbucket 拉取请求和已连接的第三方数据。可根据拉取请求起草 Jira 工单并关联到史诗任务。安装后运行 /twg-setup 连接 Antigravity。"
+  },
+  {
+    "id": "dropbox",
+    "name": "Dropbox",
+    "category": "效率与项目管理",
+    "en": "Connect Antigravity to Dropbox to search, inspect, summarize, share, collect uploads, organize folders, and clean up files with confirmation for write actions.",
+    "zh": "连接 Dropbox，搜索、查看、总结和分享文件，收集上传内容、整理文件夹及清理文件。写入操作需确认。"
+  },
+  {
+    "id": "clickup",
+    "name": "ClickUp",
+    "category": "效率与项目管理",
+    "en": "Connect Antigravity to your ClickUp workspace — manage tasks, track time, and collaborate with your team without switching context.",
+    "zh": "连接 ClickUp 工作区，管理任务、记录工时并与团队协作，无需切换应用。"
+  },
+  {
+    "id": "granola",
+    "name": "Granola",
+    "category": "效率与项目管理",
+    "en": "The AI notepad for meetings. Connect to your meeting history and use your conversation context to get things done.",
+    "zh": "AI 会议笔记工具。连接历史会议记录，结合对话上下文处理后续工作。"
+  },
+  {
+    "id": "docusign",
+    "name": "Docusign",
+    "category": "效率与项目管理",
+    "en": "Build, test, and debug Docusign integrations with developer skills for authentication, template-based signing, envelope status, and troubleshooting.",
+    "zh": "构建、测试和调试 Docusign 集成，涵盖身份验证、基于模板的签署、信封状态和故障排查。"
+  },
+  {
+    "id": "trello",
+    "name": "Trello",
+    "category": "效率与项目管理",
+    "en": "Official Trello plugin with the Trello MCP server and a skill for boards, lists, cards, checklists, Inbox, and Planner.",
+    "zh": "Trello 官方插件，包含 MCP 服务器以及管理看板、列表、卡片、核对清单、收件箱和规划器的技能。"
+  },
+  {
+    "id": "monday",
+    "name": "monday.com",
+    "category": "效率与项目管理",
+    "en": "Plan and track work in monday.com from Antigravity: create, update and assign items, write docs, and build forms that turn requests into items.",
+    "zh": "在 Antigravity 中规划和跟踪 monday.com 工作。创建、更新和分派事项，编写文档，并通过表单将请求转换为事项。"
+  },
+  {
+    "id": "pandadoc",
+    "name": "PandaDoc",
+    "category": "效率与项目管理",
+    "en": "Create and send proposals, quotes, and contracts for e-signature. Track signing progress and identify documents that need follow-up.",
+    "zh": "创建并发送提案、报价单和合同以供电子签署，跟踪签署进度并找出需要跟进的文档。"
+  },
+  {
+    "id": "anydo",
+    "name": "Any.do",
+    "category": "效率与项目管理",
+    "en": "Manage Any.do personal tasks, workspace boards and sections, subtasks, reminders, and connected calendar events from your agent.",
+    "zh": "通过智能体管理 Any.do 个人任务、工作区看板及分区、子任务、提醒和已连接的日历事件。"
+  },
+  {
+    "id": "cloudflare",
+    "name": "Cloudflare",
+    "category": "云托管与部署",
+    "en": "Build, deploy and manage apps on Cloudflare Workers, storage and AI, with platform skills and the Cloudflare API through one MCP server.",
+    "zh": "通过一个 MCP 服务器使用 Cloudflare API 和平台技能，在 Workers、存储及 AI 服务上构建、部署和管理应用。"
+  },
+  {
+    "id": "vercel-plugin",
+    "name": "Vercel",
+    "category": "云托管与部署",
+    "en": "Build and deploy web apps and AI agents on Vercel with skills for Next.js, AI SDK, and cloud services, plus the official Vercel MCP server.",
+    "zh": "借助 Next.js、AI SDK、云服务技能和官方 Vercel MCP 服务器，在 Vercel 上构建并部署 Web 应用与 AI 智能体。"
+  },
+  {
+    "id": "netlify",
+    "name": "Netlify",
+    "category": "云托管与部署",
+    "en": "Build and deploy on Netlify: functions, edge functions, blobs, database, identity, forms, image CDN, caching, and AI Gateway, plus the Netlify MCP server.",
+    "zh": "在 Netlify 上开发和部署应用，支持函数、边缘函数、对象存储、数据库、身份管理、表单、图片 CDN、缓存、AI Gateway 和 Netlify MCP 服务器。"
+  },
+  {
+    "id": "railway",
+    "name": "Railway",
+    "category": "云托管与部署",
+    "en": "Deploy, configure, monitor, and troubleshoot apps, databases, and infrastructure on Railway from Antigravity with Railway's agent skill and hosted MCP server.",
+    "zh": "通过 Railway 技能和托管 MCP 服务器，在 Antigravity 中部署、配置、监控 Railway 应用、数据库和基础设施并排查故障。"
+  },
+  {
+    "id": "wordpress",
+    "name": "WordPress",
+    "category": "云托管与部署",
+    "en": "Build, publish, and manage WordPress.com and Jetpack-connected sites. Draft posts, edit blocks, check traffic stats, moderate comments, and manage plugins.",
+    "zh": "构建、发布和管理 WordPress.com 及已连接 Jetpack 的网站。起草文章、编辑区块、查看流量、审核评论并管理插件。"
+  },
+  {
+    "id": "wix",
+    "name": "Wix",
+    "category": "云托管与部署",
+    "en": "Build Wix apps and headless sites, and manage Wix stores, bookings, CMS and more, with Wix CLI skills and the official Wix MCP server.",
+    "zh": "借助 Wix CLI 技能和官方 MCP 服务器构建 Wix 应用及前后端分离的网站，管理商店、预约和内容管理系统等。"
+  },
+  {
+    "id": "spacefast",
+    "name": "Spacefast",
+    "category": "云托管与部署",
+    "en": "Turn an idea into a website, dashboard, report, or small web tool you can share. Build it in chat or bring your own work, and publish it with Spacefast.",
+    "zh": "将想法变成可分享的网站、仪表板、报告或小型网页工具。可在对话中构建，也可导入已有作品并通过 Spacefast 发布。"
+  },
+  {
+    "id": "auth0",
+    "name": "Auth0",
+    "category": "开发工具",
+    "en": "Add Auth0 authentication to any app: login, MFA, SSO, Organizations, RBAC, custom domains, and branding. Debug auth errors and migrate from other providers.",
+    "zh": "为应用接入 Auth0 登录、多因素认证、单点登录、组织、角色权限、自定义域名和品牌外观。支持排查认证错误及从其他服务迁移。"
+  },
+  {
+    "id": "postman",
+    "name": "Postman",
+    "category": "开发工具",
+    "en": "Equip Antigravity with specialized Postman skills for the complete API lifecycle. Discover, design, test, document, mock, monitor, and improve APIs through agent-friendly, filesystem-first workflows.",
+    "zh": "提供覆盖 API 全生命周期的 Postman 技能。以文件系统为基础，帮助智能体发现、设计、测试、记录、模拟、监控和改进 API。"
+  },
+  {
+    "id": "base44",
+    "name": "Base44",
+    "category": "开发工具",
+    "en": "Build and deploy Base44 full-stack apps: CLI project management, JavaScript/TypeScript SDK development, and production troubleshooting skills.",
+    "zh": "构建和部署 Base44 全栈应用，涵盖 CLI 项目管理、JavaScript/TypeScript SDK 开发和生产环境故障排查。"
+  },
+  {
+    "id": "tavily",
+    "name": "Tavily",
+    "category": "开发工具",
+    "en": "Web search, content extraction, website crawling, URL discovery, and deep research for Antigravity via Tavily's hosted MCP server and skills.",
+    "zh": "通过 Tavily 托管的 MCP 服务器和技能，在 Antigravity 中搜索网页、提取内容、抓取网站、发现网址和开展深入研究。"
+  },
+  {
+    "id": "sonarqube",
+    "name": "sonarqube",
+    "category": "开发工具",
+    "en": "SonarQube is the AI code quality and security verification platform used by millions of developers to catch bugs, vulnerabilities, and leaked secrets. This plugin enforces those standards in the agent coding loop: 7,500+ distinct issue types, secrets scanning, agentic analysis, and quality gates across 40+ languages.",
+    "zh": "在智能体编程过程中应用 SonarQube 的代码质量与安全标准。覆盖 40 多种语言和 7,500 多类问题，支持密钥泄露扫描、智能体分析和质量门禁。"
+  },
+  {
+    "id": "parallel",
+    "name": "Parallel",
+    "category": "开发工具",
+    "en": "Search the live web and fetch page content with Parallel's hosted MCP server. Free access with no Parallel account, API key, or Parallel CLI required.",
+    "zh": "通过 Parallel 托管的 MCP 服务器实时搜索网络并获取网页内容。可免费使用，无需 Parallel 账号、API 密钥或 CLI。"
+  },
+  {
+    "id": "sentry",
+    "name": "Sentry",
+    "category": "开发工具",
+    "en": "Set up Sentry monitoring, investigate production errors, and configure alerts and releases with expert skills and live context from your Sentry projects.",
+    "zh": "借助 Sentry 项目的实时信息和专业技能，设置监控、调查生产环境错误并配置告警和版本发布。"
+  },
+  {
+    "id": "keenable",
+    "name": "Keenable",
+    "category": "开发工具",
+    "en": "Search the web and read any page as clean markdown with Keenable, a search engine built for AI agents. Keyless: no signup or API key needed.",
+    "zh": "使用面向 AI 智能体的 Keenable 搜索引擎搜索网页，并以简洁的 Markdown 格式阅读页面。无需注册或 API 密钥。"
+  },
+  {
+    "id": "mongodb-atlas",
+    "name": "MongoDB Atlas (Managed MCP)",
+    "category": "开发工具",
+    "en": "Official Antigravity plugin for MongoDB Atlas (hosted MCP Server + Skills). Connect to the MongoDB-hosted Atlas MCP server, explore data, manage collections, optimize queries, generate reliable code, implement best practices, develop advanced features, and more.",
+    "zh": "MongoDB Atlas 官方插件，包含托管 MCP 服务器和技能。支持探索数据、管理集合、优化查询、生成代码并应用开发最佳实践。"
+  },
+  {
+    "id": "harness-antigravity",
+    "name": "Harness",
+    "category": "开发工具",
+    "en": "Build and debug pipelines, manage deployments, investigate security findings, and operate Harness with connected tools and reusable workflow skills.",
+    "zh": "通过已连接的工具和可复用的工作流技能操作 Harness，构建及调试流水线、管理部署并调查安全问题。"
+  },
+  {
+    "id": "clerk",
+    "name": "Clerk",
+    "category": "开发工具",
+    "en": "Add authentication and user management with Clerk. Skills for setup, frameworks, organizations, billing, webhooks, and testing, plus the Clerk MCP server.",
+    "zh": "使用 Clerk 添加身份验证和用户管理功能。包含 Clerk MCP 服务器及配置、框架、组织、计费、Webhook 和测试技能。"
+  },
+  {
+    "id": "virustotal",
+    "name": "VirusTotal",
+    "category": "开发工具",
+    "en": "Investigate files, URLs, domains and IP addresses with VirusTotal threat intelligence, analysis and submission recovery.",
+    "zh": "使用 VirusTotal 威胁情报、分析和提交记录恢复功能，检查文件、网址、域名及 IP 地址。"
+  },
+  {
+    "id": "qodo",
+    "name": "Qodo",
+    "category": "开发工具",
+    "en": "Set up Qodo, explore code and repository history, review local changes, and resolve pull-request findings directly from Antigravity.",
+    "zh": "在 Antigravity 中配置 Qodo、查看代码和仓库历史、审查本地更改并处理拉取请求中的问题。"
+  },
+  {
+    "id": "betterstack",
+    "name": "Better Stack",
+    "category": "开发工具",
+    "en": "Investigate incidents, check who's on call, and query logs, metrics, traces, errors and RUM in Better Stack. Build dashboards and manage uptime monitors.",
+    "zh": "在 Better Stack 中调查事件、查看值班人员，查询日志、指标、追踪、错误和真实用户监控数据，并创建仪表板和管理可用性监控。"
+  },
+  {
+    "id": "datadog",
+    "name": "Datadog",
+    "category": "开发工具",
+    "en": "Use Datadog directly in Antigravity through a preconfigured Datadog MCP server. Query logs, metrics, traces, dashboards, and more through natural conversation.",
+    "zh": "通过预配置的 Datadog MCP 服务器，在 Antigravity 中用自然语言查询日志、指标、追踪和仪表板等数据。"
+  },
+  {
+    "id": "endor-labs-agent-kit",
+    "name": "Endor Labs Agent Kit",
+    "category": "开发工具",
+    "en": "Packaged workflows for SCA remediation, AI SAST triage, CI/CD posture, malware response, findings review, Endor Labs setup, and more.",
+    "zh": "提供软件成分分析问题修复、AI 静态分析结果分级、CI/CD 安全评估、恶意软件应对、发现项审查和 Endor Labs 配置等工作流。"
+  },
+  {
+    "id": "testmu-ai",
+    "name": "TestMu AI",
+    "category": "开发工具",
+    "en": "Run, debug and triage tests on the TestMu AI cloud, plus Kane CLI for browser and mobile test automation and Rook CLI for testing AI agents.",
+    "zh": "在 TestMu AI 云端运行、调试和分类测试。使用 Kane CLI 自动测试浏览器及移动应用，使用 Rook CLI 测试 AI 智能体。"
+  },
+  {
+    "id": "expo",
+    "name": "Expo",
+    "category": "开发工具",
+    "en": "Develop, verify, deploy, and monitor mobile apps with Expo and React Native, from Expo docs to EAS builds, TestFlight, and app stores.",
+    "zh": "使用 Expo 和 React Native 开发、验证、部署和监控移动应用，覆盖 Expo 文档、EAS 构建、TestFlight 和应用商店发布。"
+  },
+  {
+    "id": "keenable-select",
+    "name": "Keenable SELECT",
+    "category": "开发工具",
+    "en": "Ask a question of the live web and get a table back. Keenable SELECT runs many searches, reads the pages and extracts the fields you need in one call. Sign in with a Keenable account.",
+    "zh": "向实时网络提问并获取表格结果。Keenable SELECT 一次调用即可执行多次搜索、阅读网页并提取指定字段。需登录 Keenable 账号。"
+  },
+  {
+    "id": "grafana-cloud-mcp",
+    "name": "Grafana Cloud",
+    "category": "开发工具",
+    "en": "Query Grafana Cloud metrics, logs, traces and profiles, manage dashboards, alerts and incidents, and ask Grafana Assistant through the hosted MCP server.",
+    "zh": "查询 Grafana Cloud 的指标、日志、追踪和性能剖析数据，管理仪表板、告警及事件，并通过托管 MCP 服务器向 Grafana Assistant 提问。"
+  },
+  {
+    "id": "dynatrace",
+    "name": "Dynatrace",
+    "category": "开发工具",
+    "en": "Investigate production issues with real Dynatrace data: problems and root causes, logs, metrics, traces, and vulnerabilities, via skills and the MCP server.",
+    "zh": "通过技能和 MCP 服务器使用 Dynatrace 实际数据排查生产问题，涵盖根因、日志、指标、追踪及漏洞信息。"
+  },
+  {
+    "id": "leapwork-play",
+    "name": "Leapwork Play",
+    "category": "开发工具",
+    "en": "Create, run and debug Leapwork Play tests and runlists, build agents, and hand work to Play's AI workflows, right from Antigravity.",
+    "zh": "在 Antigravity 中创建、运行和调试 Leapwork Play 测试及运行列表，构建智能体并将任务交给 Play 的 AI 工作流。"
+  },
+  {
+    "id": "soc",
+    "name": "Exabeam Agentic SOC",
+    "category": "开发工具",
+    "en": "Triage Exabeam New-Scale alerts and cases end to end: gather the evidence, map MITRE, reach a verdict, and record it behind an approval step.",
+    "zh": "处理 Exabeam New-Scale 告警和案件，收集证据、映射 MITRE 分类、形成研判结论，并在审批后记录。"
+  },
+  {
+    "id": "arize-skills",
+    "name": "Arize AX",
+    "category": "开发工具",
+    "en": "Query Arize AX projects, traces, datasets, and experiments from Antigravity, with skills for tracing, evals, and prompt optimization.",
+    "zh": "在 Antigravity 中查询 Arize AX 项目、追踪、数据集和实验，使用配套技能进行追踪、评估和提示词优化。"
+  },
+  {
+    "id": "scandit-sdk",
+    "name": "Scandit SDK",
+    "category": "开发工具",
+    "en": "Skills for integrating the Scandit Data Capture SDK: product selection, docs and implementation guides for barcode scanning, ID capture and smart label capture.",
+    "zh": "集成 Scandit Data Capture SDK，提供产品选型、文档和实施指南，涵盖条码扫描、证件采集和智能标签识别。"
+  },
+  {
+    "id": "crowdstrike",
+    "name": "CrowdStrike Falcon",
+    "category": "开发工具",
+    "en": "Use the official CrowdStrike-hosted MCP server to work across Falcon: detections, cases, threat intel, SIEM, hosts, vulnerabilities, cloud, and more.",
+    "zh": "通过 CrowdStrike 官方托管的 MCP 服务器访问 Falcon 的检测、案件、威胁情报、SIEM、主机、漏洞及云环境等信息。"
+  },
+  {
+    "id": "incident-io",
+    "name": "incident.io",
+    "category": "开发工具",
+    "en": "Respond to and investigate incidents, manage on-call schedules and escalations, and write runbooks and skills. Bundles the official incident.io MCP server.",
+    "zh": "响应和调查事件，管理值班安排与升级流程，编写操作手册和技能。包含 incident.io 官方 MCP 服务器。"
+  },
+  {
+    "id": "neo4j",
+    "name": "Neo4j",
+    "category": "开发工具",
+    "en": "Agent skills for Neo4j graph database — write Cypher queries, design graph models, use drivers, run imports, build GraphRAG pipelines, run GDS algorithms, and manage Aura instances.",
+    "zh": "为 Neo4j 图数据库编写 Cypher 查询、设计图模型、使用驱动、导入数据、构建 GraphRAG 流水线、运行 GDS 算法并管理 Aura 实例。"
+  },
+  {
+    "id": "ping-identity-pingone",
+    "name": "PingOne",
+    "category": "开发工具",
+    "en": "Agent plugin for PingOne multi-tenant. Includes skills and a remote MCP server that lets AI agents configure and monitor your PingOne environments.",
+    "zh": "适用于 PingOne 多租户环境的智能体插件，提供配置和监控 PingOne 环境的技能及远程 MCP 服务器。"
+  },
+  {
+    "id": "sentinelone-purple-mcp",
+    "name": "SentinelOne Purple AI",
+    "category": "开发工具",
+    "en": "Query your SentinelOne Singularity Console from Antigravity through a self-hosted, read-only Purple AI MCP server. Requires an active console deployment, your console URL, and an API token.",
+    "zh": "通过自行托管的只读 Purple AI MCP 服务器查询 SentinelOne Singularity 控制台。需要已部署的控制台、控制台网址和 API 令牌。"
+  },
+  {
+    "id": "coderabbit",
+    "name": "CodeRabbit",
+    "category": "开发工具",
+    "en": "CodeRabbit is the governance and control layer for agentic software development helping developers trust AI written code.",
+    "zh": "为智能体软件开发提供代码治理与管控，帮助开发者评估 AI 编写的代码是否可靠。"
+  },
+  {
+    "id": "browse",
+    "name": "Browserbase",
+    "category": "开发工具",
+    "en": "Give your agent a real browser: navigate, click, type, screenshot, and extract data from any site, locally or on Browserbase cloud browsers.",
+    "zh": "让智能体使用本地或 Browserbase 云端浏览器访问网站、点击、输入、截图和提取数据。"
+  },
+  {
+    "id": "supabase",
+    "name": "Supabase",
+    "category": "开发工具",
+    "en": "Official Supabase plugin for Antigravity with Supabase skills and MCP access for project management, database work, auth, storage, and Postgres best practices.",
+    "zh": "Supabase 官方插件，提供项目管理、数据库、身份验证、存储和 Postgres 最佳实践等技能及 MCP 访问能力。"
+  },
+  {
+    "id": "context7",
+    "name": "Context7",
+    "category": "开发工具",
+    "en": "Up-to-date documentation lookup. Pull version-specific documentation and code examples directly from source repositories into your coding agent's context.",
+    "zh": "查找最新文档，直接将源代码仓库中特定版本的文档和代码示例引入编程智能体的上下文。"
+  },
+  {
+    "id": "superpowers",
+    "name": "Superpowers",
+    "category": "开发工具",
+    "en": "Make your coding agent a better engineer",
+    "zh": "提升编程智能体的软件工程能力。"
+  },
+  {
+    "id": "unity",
+    "name": "Unity",
+    "category": "开发工具",
+    "en": "Unity's official plugin for Antigravity, with curated skills for game development, monetization, and performance optimization.",
+    "zh": "Unity 官方插件，提供游戏开发、商业变现和性能优化方面的精选技能。"
+  },
+  {
+    "id": "stripe",
+    "name": "Stripe",
+    "category": "商业",
+    "en": "Accept payments and grow your business. Stripe's official MCP server enables AI agents to manage customers, products, prices, payment links, invoices, subscriptions, and refunds, as well as search Stripe documentation.",
+    "zh": "通过 Stripe 官方 MCP 服务器收款并管理客户、产品、价格、支付链接、发票、订阅及退款，也可搜索 Stripe 文档。"
+  },
+  {
+    "id": "zapier",
+    "name": "Zapier",
+    "category": "商业",
+    "en": "Automate workflows across 10,000+ apps. Run one-off actions or build automations for YouTube, Instagram, Gmail, Facebook Pages, LinkedIn, Slack, Pinterest.",
+    "zh": "在超过一万款应用之间自动执行工作流。支持为 YouTube、Instagram、Gmail、Facebook Pages、LinkedIn、Slack 和 Pinterest 执行单次操作或创建自动化任务。"
+  },
+  {
+    "id": "semrush",
+    "name": "Semrush",
+    "category": "商业",
+    "en": "SEO workflows on live Semrush data: keyword research, site audits, backlinks, competitor, traffic and market analytics, PPC, and AI brand visibility.",
+    "zh": "基于 Semrush 实时数据开展 SEO 工作，涵盖关键词研究、网站审计、反向链接、竞品、流量、市场分析、点击付费广告和 AI 品牌可见度。"
+  },
+  {
+    "id": "wispr-flow",
+    "name": "Wispr Flow",
+    "category": "商业",
+    "en": "Search and read your Wispr Flow meeting notes, transcripts, scratchpad notes, and calendar events. Read-only access to your own account.",
+    "zh": "搜索并阅读 Wispr Flow 会议笔记、转录文本、随手记和日历事件。仅支持只读访问自己的账号。"
+  },
+  {
+    "id": "databricks",
+    "name": "Databricks",
+    "category": "商业",
+    "en": "Databricks skills for the CLI, Apps, Lakebase, Model Serving, Lakeflow Jobs, Spark Declarative Pipelines, Declarative Automation Bundles (DABs), and classic-to-serverless migration. On CLI v1.27.0+, the skills tag CLI requests with loaded skill names in the User-Agent, sent to your Databricks workspace or account and, for some auth types, the token provider. Opt out with DATABRICKS_CLI_DISABLE_TELEMETRY=1.",
+    "zh": "提供 Databricks CLI、Apps、Lakebase、模型服务、Lakeflow Jobs、Spark 声明式流水线、DAB 及无服务器迁移技能。CLI 1.27.0 及以上版本会在 User-Agent 中携带已加载的技能名，发送至工作区或账号，部分认证方式还会发送至令牌提供方。可设置 DATABRICKS_CLI_DISABLE_TELEMETRY=1 退出。"
+  },
+  {
+    "id": "zoho-bigin",
+    "name": "Bigin",
+    "category": "商业",
+    "en": "Manage your Bigin CRM from Antigravity: review pipelines, find contacts and deals, log calls, plan follow-ups, and email customers.",
+    "zh": "在 Antigravity 中管理 Bigin CRM，查看销售流程、查找联系人和交易、记录通话、安排跟进并向客户发送邮件。"
+  },
+  {
+    "id": "levels-fyi",
+    "name": "Levels.fyi",
+    "category": "商业",
+    "en": "Salaries, jobs & career advice. Levels.fyi is your career companion to ensure you get paid fairly and find jobs you'll love.",
+    "zh": "查询薪资、职位和职业建议，帮助你了解合理薪酬并寻找喜欢的工作。"
+  },
+  {
+    "id": "intercom",
+    "name": "Intercom",
+    "category": "商业",
+    "en": "Search Intercom conversations, contacts, and companies, spot support trends, and install the Intercom Messenger with secure identity verification.",
+    "zh": "搜索 Intercom 对话、联系人和公司，了解客服趋势，并安装带安全身份验证的 Intercom Messenger。"
+  },
+  {
+    "id": "zoho-crm-plugin",
+    "name": "Zoho CRM",
+    "category": "商业",
+    "en": "Build on Zoho CRM v8: REST API, Deluge functions, ClientScript, widgets, COQL and connections, with live CRM data through your Zoho MCP server.",
+    "zh": "基于 Zoho CRM v8 使用 REST API、Deluge 函数、ClientScript、组件、COQL 和连接，通过 Zoho MCP 服务器获取实时 CRM 数据。"
+  },
+  {
+    "id": "zohobooks-antigravity",
+    "name": "Zoho Books",
+    "category": "商业",
+    "en": "Run Zoho Books from Antigravity: invoicing, bills, banking, journals, projects, items, taxes, customization and automation.",
+    "zh": "在 Antigravity 中处理 Zoho Books 的发票、账单、银行业务、日记账、项目、物料、税务、自定义配置和自动化。"
+  },
+  {
+    "id": "zoho-projects",
+    "name": "Zoho Projects",
+    "category": "商业",
+    "en": "Connect Zoho Projects to Antigravity to turn tasks and issues into working code. Access project context, investigate bugs, and update work items as you develop.",
+    "zh": "将 Zoho Projects 任务和问题转化为代码。在开发过程中获取项目上下文、排查缺陷并更新工作项。"
+  },
+  {
+    "id": "zoho-desk-antigravity",
+    "name": "Zoho Desk",
+    "category": "商业",
+    "en": "Zoho Desk plugin for Antigravity. Review, prioritize, and update Zoho Desk tickets directly from Antigravity through Zoho Desk MCP and includes a Ticket Prioritization Agent for triage and priority updates.",
+    "zh": "通过 Zoho Desk MCP 查看、排序和更新工单。包含工单优先级智能体，可对工单分类并调整优先级。"
+  },
+  {
+    "id": "mumo",
+    "name": "mumo",
+    "category": "更多插件",
+    "en": "Bring Claude, GPT, Kimi & more into Antigravity. Run a multi-model panel with cross-model reactions, or ask one model for a second opinion. US & Canada only.",
+    "zh": "在 Antigravity 中使用 Claude、GPT、Kimi 等模型。可让多个模型相互评议，或向单个模型征求第二意见。仅限美国和加拿大。"
+  },
+  {
+    "id": "obsidian",
+    "name": "Obsidian",
+    "category": "更多插件",
+    "en": "Work with local Obsidian vaults using the Obsidian CLI and skills for Markdown, Bases, Canvas, Sync and Publish, web extraction, and templates.",
+    "zh": "通过 Obsidian CLI 操作本地笔记库，支持 Markdown、Bases、Canvas、同步与发布、网页内容提取及模板。"
+  },
+  {
+    "id": "n8n-skills",
+    "name": "n8n",
+    "category": "更多插件",
+    "en": "Build, test, and manage n8n workflows and Agents through your instance MCP server. Use official skills for node setup, credentials, and debugging.",
+    "zh": "通过实例的 MCP 服务器构建、测试和管理 n8n 工作流及智能体，使用官方技能配置节点、管理凭据和调试。"
+  },
+  {
+    "id": "adspirer-analytics",
+    "name": "Adspirer Marketing Analytics",
+    "category": "更多插件",
+    "en": "Read-only marketing analytics: report spend, conversions, CPA and ROAS across ad platforms, GA4 and Search Console. It never changes your accounts.",
+    "zh": "只读营销分析。汇总广告平台、GA4 和 Search Console 的支出、转化、单次获客成本及广告支出回报率，不更改账号。"
+  },
+  {
+    "id": "scriptivox",
+    "name": "Scriptivox",
+    "category": "更多插件",
+    "en": "Transcribe meetings, interviews, podcasts and videos in 119 languages, then write minutes, show notes and subtitles from the transcripts.",
+    "zh": "支持 119 种语言的会议、采访、播客和视频转录，可根据转录文本编写纪要、节目说明和字幕。"
+  },
+  {
+    "id": "tripo-3d",
+    "name": "Tripo 3D",
+    "category": "更多插件",
+    "en": "Generate and edit 3D models from text or images, including texturing, segmentation, rigging and animation, for games, apps and 3D printing with the Tripo API.",
+    "zh": "通过 Tripo API 根据文本或图片生成和编辑 3D 模型，支持纹理、分割、骨骼绑定和动画，适用于游戏、应用及 3D 打印。"
+  },
+  {
+    "id": "firecrawl",
+    "name": "Firecrawl",
+    "category": "更多插件",
+    "en": "Search and access more data. Search the web, scrape any page into clean Markdown or structured data, and interact with live pages through hosted Firecrawl MCP.",
+    "zh": "通过托管的 Firecrawl MCP 搜索网络，将网页提取为简洁的 Markdown 或结构化数据，并与实时页面交互。"
+  },
+  {
+    "id": "whywontai",
+    "name": "Why Won't AI",
+    "category": "更多插件",
+    "en": "See what GPTBot, ClaudeBot, PerplexityBot and other AI crawlers get from a website. Skills and a remote MCP server for robots.txt checks, AI visibility scans and agent directory listings.",
+    "zh": "查看 GPTBot、ClaudeBot、PerplexityBot 等 AI 爬虫能从网站获取的内容。通过技能和远程 MCP 服务器检查 robots.txt、评估 AI 可见度及查询智能体目录。"
+  },
+  {
+    "id": "meshy",
+    "name": "Meshy",
+    "category": "更多插件",
+    "en": "Generate 3D models from text or images with Meshy, then texture them and download game-ready GLB, FBX, OBJ and USDZ files, using your Meshy credits.",
+    "zh": "使用 Meshy 点数从文字或图片生成 3D 模型，添加纹理并下载适用于游戏的 GLB、FBX、OBJ 和 USDZ 文件。"
+  },
+  {
+    "id": "graphify",
+    "name": "Graphify",
+    "category": "更多插件",
+    "en": "Shared codebase context for Antigravity: search indexed code, trace callers and dependencies, check change impact, and recall team Memory.",
+    "zh": "在 Antigravity 中共享代码库上下文。搜索已索引的代码，追踪调用方和依赖关系，评估变更影响并查阅团队记忆。"
+  },
+  {
+    "id": "subframe",
+    "name": "Subframe",
+    "category": "更多插件",
+    "en": "Design pages, components, and snippets in Subframe, a visual design tool built on HTML and CSS. Find inspiration in real websites and manage your theme and tokens.",
+    "zh": "在基于 HTML 和 CSS 的可视化工具 Subframe 中设计页面、组件和代码片段，从真实网站获取灵感，管理主题和设计变量。"
+  },
+  {
+    "id": "designkit",
+    "name": "Designkit",
+    "category": "更多插件",
+    "en": "Create product images, marketing visuals, videos and presentations with Designkit. Revise existing designs and export presentation files.",
+    "zh": "使用 Designkit 制作产品图、营销素材、视频及演示文稿，修改现有设计并导出演示文件。"
+  },
+  {
+    "id": "legal-data-hunter",
+    "name": "Legal Data Hunter",
+    "category": "更多插件",
+    "en": "Search and resolve primary legal sources across 230+ jurisdictions: legislation, case law, and citations, via the Legal Data Hunter MCP.",
+    "zh": "通过 Legal Data Hunter MCP 检索和核对超过 230 个司法辖区的原始法律资料，包括立法、判例和引证。"
+  },
+  {
+    "id": "wixel",
+    "name": "Wixel",
+    "category": "更多插件",
+    "en": "Create images, logos, slide decks, videos, ads, game art and documents with Wixel, the AI design studio by Wix, without leaving your editor.",
+    "zh": "在编辑器中使用 Wix 的 AI 设计工作室 Wixel 制作图像、标志、幻灯片、视频、广告、游戏美术素材和文档。"
+  },
+  {
+    "id": "remote-desktop-commander",
+    "name": "Remote Desktop Commander",
+    "category": "更多插件",
+    "en": "Use files, terminal and processes on your own computers from Antigravity, through Desktop Commander's hosted remote MCP server.",
+    "zh": "通过 Desktop Commander 托管的远程 MCP 服务器，在 Antigravity 中操作自己电脑上的文件、终端和进程。"
+  },
+  {
+    "id": "descrybe-legal-engine",
+    "name": "Descrybe Legal Engine",
+    "category": "更多插件",
+    "en": "Research U.S. case law, statutes, regulations, and court rules. Find authorities, check quotations against opinions, and see how later courts cite a case.",
+    "zh": "研究美国判例、成文法、法规及法院规则，查找法律依据，对照判决意见核实引文，并查看后续法院如何引用案件。"
+  },
+  {
+    "id": "looker",
+    "name": "Looker",
+    "category": "更多插件",
+    "en": "Connect to your managed Looker MCP server to explore data, run saved Looks, build dashboards, and validate LookML.",
+    "zh": "连接托管的 Looker MCP 服务器，探索数据、运行已保存的 Look、构建仪表板并验证 LookML。"
+  },
+  {
+    "id": "sinch",
+    "name": "Sinch",
+    "category": "更多插件",
+    "en": "Antigravity CLI plugin for Sinch: Conversation API (SMS, RCS, WhatsApp), Voice, Verification, Fax, Numbers, 10DLC, Email (Mailgun, Mailjet), and more",
+    "zh": "适用于 Antigravity CLI 的 Sinch 插件，支持对话 API（短信、RCS、WhatsApp）、语音、验证、传真、号码、10DLC 和邮件（Mailgun、Mailjet）等服务。"
+  },
+  {
+    "id": "orca-security",
+    "name": "Orca Security",
+    "category": "更多插件",
+    "en": "Investigate cloud risk from your IDE: query Orca alerts, assets, attack paths, CVEs and compliance posture, and triage findings with Orca's MCP server.",
+    "zh": "在开发环境中评估云风险，查询 Orca 告警、资产、攻击路径、CVE 和合规状况，通过 MCP 服务器对发现项分级。"
+  },
+  {
+    "id": "midpage",
+    "name": "Midpage Legal Research",
+    "category": "更多插件",
+    "en": "Research US case law, statutes, and regulations, plus live dockets from federal and state courts. A Midpage account is required.",
+    "zh": "研究美国判例、成文法和法规，查询联邦及州法院的实时案件记录。需要 Midpage 账号。"
+  },
+  {
+    "id": "cobrief",
+    "name": "cobrief",
+    "category": "更多插件",
+    "en": "Search European procurement data and manage your tender pipeline.",
+    "zh": "搜索欧洲采购数据，管理投标项目及进度。"
+  },
+  {
+    "id": "bird",
+    "name": "Bird",
+    "category": "更多插件",
+    "en": "Bird is the communications infrastructure AI agents operate: email, SMS, and WhatsApp Business, with a delivery timestamp or the exact failure reason.",
+    "zh": "为 AI 智能体提供邮件、短信和 WhatsApp Business 通信服务，返回送达时间或具体的失败原因。"
+  },
+  {
+    "id": "forge-agent-lens",
+    "name": "CoreWeave Forge Agent Lens",
+    "category": "更多插件",
+    "en": "Export Google Antigravity agent, model, tool, and sub-agent spans through the CoreWeave Forge SDK.",
+    "zh": "通过 CoreWeave Forge SDK 导出 Google Antigravity 智能体、模型、工具和子智能体的追踪跨度数据。"
+  },
+  {
+    "id": "passim",
+    "name": "Passim AI",
+    "category": "更多插件",
+    "en": "U.S. immigration law research: published and unpublished BIA/AAO and federal cases, INA/CFR, USCIS policy, citator validity checks, and visa bulletins.",
+    "zh": "研究美国移民法，涵盖已公布及未公布的 BIA、AAO 和联邦案件、INA、CFR、USCIS 政策、引证有效性核查及签证公告。"
+  },
+  {
+    "id": "lawve",
+    "name": "Lawve",
+    "category": "更多插件",
+    "en": "Use legal methods and guidance shared by practitioners directly in Antigravity. Discover legal agent skills and apply their authors' methodologies.",
+    "zh": "在 Antigravity 中查找法律智能体技能，使用法律从业者分享的研究方法和指导。"
+  },
+  {
+    "id": "courtlistener",
+    "name": "CourtListener",
+    "category": "更多插件",
+    "en": "Search U.S. case law, federal dockets and filings, judges and oral arguments from CourtListener, and verify legal citations. Includes skills for legal research, citation checking, docket research and judge research.",
+    "zh": "通过 CourtListener 检索美国判例、联邦案件记录和诉讼文件、法官资料及口头辩论，并核实法律引证。提供法律、案件和法官研究技能。"
+  },
+  {
+    "id": "framer",
+    "name": "Framer",
+    "category": "更多插件",
+    "en": "Design, update, and publish websites with Framer",
+    "zh": "使用 Framer 设计、更新和发布网站。"
+  },
+  {
+    "id": "aiven",
+    "name": "Aiven",
+    "category": "更多插件",
+    "en": "Easily deploy managed PostgreSQL (pg), Kafka, OpenSearch, Clickhouse and other databases, streaming and apps. Free tier available, up and running in minutes.",
+    "zh": "部署托管的 PostgreSQL、Kafka、OpenSearch、ClickHouse 等数据库、流式处理服务和应用。提供免费套餐，几分钟即可开始使用。"
+  },
+  {
+    "id": "solve-eu",
+    "name": "Solve Intelligence (EU)",
+    "category": "更多插件",
+    "en": "Search patent publications and non-patent literature, check patent status, and look up patent law and standards with Solve Intelligence.",
+    "zh": "使用 Solve Intelligence 搜索专利公开文献和非专利文献，检查专利状态并查阅专利法及相关标准。"
+  },
+  {
+    "id": "mint",
+    "name": "Mint",
+    "category": "更多插件",
+    "en": "Create 3D models, worlds, materials, and asset packs from Antigravity. Inspect your Mint projects and retrieve finished assets, including GLB models.",
+    "zh": "在 Antigravity 中创建 3D 模型、场景、材质和资源包，查看 Mint 项目并获取已完成的资源，包括 GLB 模型。"
+  },
+  {
+    "id": "policymate",
+    "name": "PolicyMate",
+    "category": "更多插件",
+    "en": "Search legislation, regulation, hearings and transcripts, and read your PolicyMate feed, daily briefings and upcoming events.",
+    "zh": "搜索立法、法规、听证会和文字记录，查看 PolicyMate 动态、每日简报及即将举行的活动。"
+  },
+  {
+    "id": "tolstoy",
+    "name": "Tolstoy",
+    "category": "更多插件",
+    "en": "Create images and videos from your store's products, manage your media library and read store analytics with Tolstoy.",
+    "zh": "使用 Tolstoy 根据店铺商品制作图片和视频，管理媒体库并查看店铺分析数据。"
+  },
+  {
+    "id": "whenever",
+    "name": "Whenever",
+    "category": "更多插件",
+    "en": "Build and manage Whenever workflow automations from Antigravity: write and save workflows, turn them on, and read the results of past runs.",
+    "zh": "在 Antigravity 中编写、保存和启用 Whenever 自动化工作流，并查看历史运行结果。"
+  },
+  {
+    "id": "trellis-law",
+    "name": "Trellis Law",
+    "category": "更多插件",
+    "en": "Direct access to the US state trial court system, enabling legal research and insights on cases, verdicts, judges, attorneys, motions, litigation trends, and more - all grounded and sourced from trial court data and documents.",
+    "zh": "直接查询美国各州初审法院的数据和文档，研究案件、裁决、法官、律师、动议及诉讼趋势等。"
+  },
+  {
+    "id": "legalquants",
+    "name": "LegalQuants",
+    "category": "更多插件",
+    "en": "Search what LegalQuants members know about legal AI: community discussions, curated notes and your member profile. Sign in with your LegalQuants account.",
+    "zh": "搜索 LegalQuants 会员分享的法律 AI 知识，包括社区讨论、精选笔记和会员资料。需使用 LegalQuants 账号登录。"
+  },
+  {
+    "id": "courtroom5",
+    "name": "Courtroom5",
+    "category": "更多插件",
+    "en": "Civil legal guidance for people handling a U.S. court case without a lawyer: assess a case, find procedural deadlines, and get next steps.",
+    "zh": "为未聘请律师、自行处理美国民事案件的人提供指导，帮助评估案情、查找程序期限和了解下一步安排。"
+  },
+  {
+    "id": "ideals",
+    "name": "Ideals",
+    "category": "更多插件",
+    "en": "Work with your Ideals virtual data rooms: find and read documents, manage rooms, folders, users and permissions, and handle Q&A for due diligence.",
+    "zh": "管理 Ideals 虚拟资料室，查找和阅读文档，管理资料室、文件夹、用户及权限，并处理尽职调查问答。"
+  },
+  {
+    "id": "ai-puffer",
+    "name": "AI Puffer",
+    "category": "更多插件",
+    "en": "Manage your WordPress website with AI: create drafts, update WooCommerce products, improve SEO and work with supported page builders.",
+    "zh": "使用 AI 管理 WordPress 网站，创建草稿、更新 WooCommerce 商品、优化搜索排名，并使用受支持的页面构建工具。"
+  },
+  {
+    "id": "deep-review",
+    "name": "Deep Review",
+    "category": "更多插件",
+    "en": "Interactive Deep Review manuscript and margin-comments viewer inside Antigravity with PDF bounding-box highlights, citation repair, live chat follow-up, and safe manuscript revisions.",
+    "zh": "在 Antigravity 中交互式查看 Deep Review 稿件和页边批注，支持 PDF 区域高亮、引文修复、实时追问和安全修订。"
+  },
+  {
+    "id": "braintrust",
+    "name": "Braintrust",
+    "category": "更多插件",
+    "en": "Explore Braintrust traces, investigate agent failures, manage prompts and datasets, and run evaluations from your Antigravity workspace.",
+    "zh": "在 Antigravity 工作区中查看 Braintrust 追踪数据、调查智能体故障、管理提示词和数据集并运行评估。"
+  },
+  {
+    "id": "tiiny-host",
+    "name": "Tiiny Host",
+    "category": "更多插件",
+    "en": "Publish files made with Antigravity as live websites on Tiiny Host with a shareable link, and list, update or delete your Tiiny Host sites.",
+    "zh": "将 Antigravity 生成的文件发布为带分享链接的 Tiiny Host 网站，查看网站列表、更新或删除网站。"
+  },
+  {
+    "id": "solve-us",
+    "name": "Solve Intelligence (US)",
+    "category": "更多插件",
+    "en": "Search patent publications and non-patent literature, check patent status, and look up patent law and standards with Solve Intelligence.",
+    "zh": "使用 Solve Intelligence 搜索专利公开文献和非专利文献，检查专利状态并查阅专利法及相关标准。"
+  },
+  {
+    "id": "directcase-legal-search",
+    "name": "DirectCase Legal Search",
+    "category": "更多插件",
+    "en": "Legal research over national and EU law for lawyers: legislation, case law and regulatory decisions, every result linked to its source.",
+    "zh": "面向律师的各国法律和欧盟法研究工具，涵盖立法、判例和监管决定，每条结果均附原始来源链接。"
+  },
+  {
+    "id": "syntheia",
+    "name": "Syntheia",
+    "category": "更多插件",
+    "en": "Ask questions across your contracts and get answers quoted from the clause text, find provisions, and redline documents in your Syntheia workspace.",
+    "zh": "在 Syntheia 工作区跨合同提问，获取引用条款原文的回答，查找具体规定并用修订标记编辑文档。"
+  },
+  {
+    "id": "boardwise",
+    "name": "BoardWise",
+    "category": "更多插件",
+    "en": "General guidance for licensed professionals facing licensing-board complaints, investigations, CE audits, deadlines and next steps. Not legal advice.",
+    "zh": "为持证专业人士提供有关执照监管机构投诉、调查、继续教育审核、期限和后续步骤的一般指导。内容不构成法律意见。"
+  },
+  {
+    "id": "mozark",
+    "name": "Mozark",
+    "category": "更多插件",
+    "en": "Generate, run, and debug app tests on real Android and iOS devices, manage test cases, and get AI root-cause analysis on failures.",
+    "zh": "在真实 Android 和 iOS 设备上生成、运行及调试应用测试，管理测试用例，并用 AI 分析失败原因。"
+  },
+  {
+    "id": "algolia-docsearch",
+    "name": "Algolia DocSearch",
+    "category": "更多插件",
+    "en": "Search current public developer documentation for libraries, frameworks, SDKs, and APIs, and get relevant excerpts with source links.",
+    "zh": "搜索库、框架、SDK 和 API 的最新公开开发文档，获取相关摘录及来源链接。"
+  },
+  {
+    "id": "res-ipsa",
+    "name": "Res Ipsa",
+    "category": "更多插件",
+    "en": "Research and note up New Zealand case law and legislation, read judgment text, and search persuasive England & Wales authority. A Res Ipsa account is required.",
+    "zh": "研究新西兰判例和立法，核查后续引证、阅读裁判原文，并搜索英格兰和威尔士的参考判例。需要 Res Ipsa 账号。"
+  },
+  {
+    "id": "vasara",
+    "name": "Vasara",
+    "category": "更多插件",
+    "en": "Reliable Polish, Lithuanian and EU legal sources – legal acts and court rulings, including ECJ rulings, plus ECHR case law. Every result has a link your agent can cite.",
+    "zh": "查阅波兰、立陶宛及欧盟的法律文件与裁判，包括欧洲法院裁决和欧洲人权法院判例。每条结果均附可引用的链接。"
+  },
+  {
+    "id": "matrixify",
+    "name": "Matrixify",
+    "category": "更多插件",
+    "en": "Manage Shopify store data through Matrixify: bulk import, export, update, and migrate.",
+    "zh": "通过 Matrixify 批量导入、导出、更新和迁移 Shopify 店铺数据。"
+  },
+  {
+    "id": "harvey",
+    "name": "Harvey",
+    "category": "更多插件",
+    "en": "Connect Harvey's legal AI to Antigravity for general legal Q&A, Vault project document analysis, and specialized knowledge source research.",
+    "zh": "将 Harvey 法律 AI 接入 Antigravity，进行一般法律问答、分析 Vault 项目文档和检索专业知识来源。"
+  },
+  {
+    "id": "learnosity-build-aide",
+    "name": "Learnosity Build Aide",
+    "category": "更多插件",
+    "en": "Build Learnosity integrations with answers from Learnosity's own documentation, API references and integration Skills, with citations.",
+    "zh": "借助 Learnosity 官方文档、API 参考和集成技能构建 Learnosity 集成，回答附有引文。"
+  },
+  {
+    "id": "gc-ai",
+    "name": "GC AI",
+    "category": "更多插件",
+    "en": "AI assistant for legal teams. Connect your GC AI workspace to ask legal questions grounded in your documents, draft contracts and memos, review and redline agreements, and run your team's playbooks.",
+    "zh": "面向法律团队的 AI 助手。连接 GC AI 工作区，依据文档回答法律问题、起草合同及备忘录、审阅和修订协议，并执行团队操作指南。"
+  },
+  {
+    "id": "comethru",
+    "name": "comethru",
+    "category": "更多插件",
+    "en": "Run your comethru workspace: events, tickets, guests, parties, contacts, messages, conferences, door, venues, promoters and sales reports, within your role.",
+    "zh": "在角色权限范围内管理 comethru 工作区中的活动、票务、来宾、聚会、联系人、消息、会议、入场、场地、推广人员和销售报告。"
+  },
+  {
+    "id": "smarter-drafter",
+    "name": "Smarter Drafter",
+    "category": "更多插件",
+    "en": "Draft client-ready legal documents through natural conversation. Every document is generated deterministically from your firm's approved precedents in Smarter Drafter.",
+    "zh": "通过自然对话起草可交付客户的法律文件。每份文件均按确定的规则，从律所在 Smarter Drafter 中批准的范本生成。"
+  },
+  {
+    "id": "alize",
+    "name": "Alizé",
+    "category": "更多插件",
+    "en": "Search, read and cite official legislation, case law and regulatory texts from the European Union, Luxembourg, Belgium, Spain and France.",
+    "zh": "搜索、阅读和引用欧盟、卢森堡、比利时、西班牙和法国的官方立法、判例及监管文件。"
+  },
+  {
+    "id": "cortex-appsec",
+    "name": "Cortex AppSec",
+    "category": "更多插件",
+    "en": "Real-time SAST guardrails, supply chain package risk enrichment, and secrets/SCA scanning of agent file edits, powered by Palo Alto Networks Cortex AppSec.",
+    "zh": "借助 Palo Alto Networks Cortex AppSec 提供实时静态安全检测、供应链软件包风险信息，以及针对智能体文件更改的密钥和软件成分扫描。"
+  },
+  {
+    "id": "lawstronaut",
+    "name": "Lawstronaut Legal Research",
+    "category": "更多插件",
+    "en": "Search legislation, regulations, and court decisions across jurisdictions, and retrieve source documents for legal research directly in Antigravity.",
+    "zh": "在 Antigravity 中跨司法辖区检索立法、法规和法院裁判，获取法律研究所需的原始文档。"
+  },
+  {
+    "id": "gdrive",
+    "name": "Google Drive",
+    "category": "Google Workspace",
+    "en": "Search, upload, download, and share files.",
+    "zh": "搜索、上传、下载和共享文件。"
+  },
+  {
+    "id": "gsheets",
+    "name": "Google Sheets",
+    "category": "Google Workspace",
+    "en": "Read, write, and format spreadsheets.",
+    "zh": "读写电子表格并设置格式。"
+  },
+  {
+    "id": "gdocs",
+    "name": "Google Docs",
+    "category": "Google Workspace",
+    "en": "Read, draft, and edit docs.",
+    "zh": "阅读、起草和编辑文档。"
+  },
+  {
+    "id": "gmail",
+    "name": "Gmail",
+    "category": "Google Workspace",
+    "en": "Search, read, draft, and send emails in Gmail.",
+    "zh": "在 Gmail 中搜索、阅读、撰写和发送邮件。"
+  },
+  {
+    "id": "gcalendar",
+    "name": "Google Calendar",
+    "category": "Google Workspace",
+    "en": "Check availability, schedule events, and RSVP.",
+    "zh": "查看空闲时间、安排日程和回复邀请。"
+  },
+  {
+    "id": "gslides",
+    "name": "Google Slides",
+    "category": "Google Workspace",
+    "en": "Read, edit, and export presentations.",
+    "zh": "阅读、编辑和导出演示文稿。"
+  },
+  {
+    "id": "canva",
+    "name": "Canva",
+    "category": "设计、创意与媒体",
+    "en": "Create, edit, review, resize, and brand-check Canva designs with the Canva MCP server.",
+    "zh": "通过 Canva MCP 服务器创建、编辑、审阅和调整 Canva 设计尺寸，并检查品牌规范。"
+  },
+  {
+    "id": "figma",
+    "name": "Figma",
+    "category": "设计、创意与媒体",
+    "en": "Turn Figma designs into production code, map components with Code Connect, and create or edit Figma files in Antigravity.",
+    "zh": "将 Figma 设计转换为生产代码，通过 Code Connect 映射组件，并在 Antigravity 中创建或编辑 Figma 文件。"
+  },
+  {
+    "id": "mobbin",
+    "name": "Mobbin",
+    "category": "设计、创意与媒体",
+    "en": "Give your AI agent 600,000+ real app screens, and the skills to use them. Includes the Mobbin MCP and a skill that redesigns your screen from patterns real apps ship, in your own design system, with the references behind every change.",
+    "zh": "为 AI 智能体提供超过 60 万个真实应用界面和 Mobbin MCP。配套技能可参考已上线的设计模式，结合你的设计系统改进界面，并标明每处改动的参考来源。"
+  },
+  {
+    "id": "kling-ai",
+    "name": "Kling AI",
+    "category": "设计、创意与媒体",
+    "en": "Create and edit images with Kling Image 4.0, generate Kling 4.0 and Flash videos with supported HDR settings, reuse Elements, and track tasks.",
+    "zh": "使用 Kling Image 4.0 创建和编辑图片，使用支持的 HDR 设置生成 Kling 4.0 和 Flash 视频，复用 Elements 并跟踪任务。"
+  },
+  {
+    "id": "invideo",
+    "name": "invideo",
+    "category": "设计、创意与媒体",
+    "en": "Connect your agent to invideo's AI-native video editor. It trims, grades and mixes on a real timeline while you watch every change land.",
+    "zh": "将智能体连接到 invideo 的 AI 视频编辑器，在时间线上剪辑、调色和混音，实时查看每次修改。"
+  },
+  {
+    "id": "cad",
+    "name": "CAD and Simulation",
+    "category": "机器人与硬件工程",
+    "en": "Build 3D CAD models, PCBs & physics sims with a live 3D viewer — parametric parts, 2D DXF/DWG, schematics, FEA/CFD/SPICE, 3D printing & renders. Runs free local open-source tools or connects to licensed workstation & cloud CAD/ECAD/CAE/BIM.",
+    "zh": "使用实时 3D 查看器构建三维 CAD 模型、电路板并进行物理仿真。支持参数化零件、二维 DXF/DWG、原理图、FEA/CFD/SPICE、3D 打印和渲染。可使用本地免费开源工具或连接已获许可的工作站及云端 CAD/ECAD/CAE/BIM 软件。"
+  },
+  {
+    "id": "robotics-overview",
+    "name": "Robotics Overview",
+    "category": "机器人与硬件工程",
+    "en": "Overview and routing guide for the Antigravity Robotics plugin suite and companion CAD and Simulation plugin, plus a skill for packaging and sharing robotics demos.",
+    "zh": "介绍 Antigravity 机器人插件套件和配套的 CAD 与仿真插件，指导如何选择工具，并提供打包和分享机器人演示的技能。"
+  },
+  {
+    "id": "robotics-simulation",
+    "name": "Robotics Simulation (MuJoCo)",
+    "category": "机器人与硬件工程",
+    "en": "Build and inspect live MuJoCo Studio simulations, author and audit 3D assets in Blender, run system identification, train GPU RL policies, and stress-test sim-to-real controllers.",
+    "zh": "在 MuJoCo Studio 中构建和检查实时仿真，在 Blender 中创作和审核 3D 资源，执行系统辨识、训练 GPU 强化学习策略，并对从仿真迁移到实机的控制器进行压力测试。"
+  },
+  {
+    "id": "robotics-hardware-design",
+    "name": "Robotics Hardware Design",
+    "category": "机器人与硬件工程",
+    "en": "Design, verify, and build 3D-printable robot tools, fixtures, scenes, and articulated desktop robots in MuJoCo with fail-early checks and hobbyist build packs.",
+    "zh": "在 MuJoCo 中设计、验证和构建可 3D 打印的机器人工具、夹具、场景及关节式桌面机器人，提供早期检查和爱好者制作套件。"
+  },
+  {
+    "id": "robotics-planning-and-control",
+    "name": "Robotics Planning & Control",
+    "category": "机器人与硬件工程",
+    "en": "Bring up, calibrate, perceive, plan, and control real and simulated robots: 3D localization, IK, collision-free motion planning, visual servoing, pick-and-place, live REPL, and safety rules.",
+    "zh": "启动和校准实体及仿真机器人，进行感知、规划和控制。涵盖三维定位、逆运动学、无碰撞运动规划、视觉伺服、抓放、实时交互控制台和安全规则。"
+  },
+  {
+    "id": "human-robot-interaction",
+    "name": "Human-Robot Interaction",
+    "category": "机器人与硬件工程",
+    "en": "Human-robot interaction (HRI) skills for expressive robot gestures, video-guided gesture imitation in MuJoCo, and social robotics workflows.",
+    "zh": "人机交互技能，涵盖有表现力的机器人手势、MuJoCo 中的视频引导手势模仿和社交机器人工作流。"
+  },
+  {
+    "id": "github",
+    "name": "GitHub",
+    "category": "更多插件",
+    "en": "Access and clone GitHub repositories in remote projects",
+    "zh": "在远程项目中访问和克隆 GitHub 仓库。"
+  },
+  {
+    "id": "google-cloud-agy-remote-beta",
+    "name": "Google Cloud: Antigravity Apps",
+    "category": "更多插件",
+    "en": "Build, deploy, and operate on Google Cloud from your coding agent: get a no-cost project (if eligible) and ship a full-stack web app using Cloud Run and Firebase, or work safely in an existing Google Cloud codebase with gcloud, authentication, and grounded Google Cloud documentation.",
+    "zh": "通过编程智能体在 Google Cloud 上构建、部署和运维应用。符合条件时可获取免费项目，使用 Cloud Run 和 Firebase 发布全栈 Web 应用。也可借助 gcloud、身份验证和 Google Cloud 官方文档，在现有代码库中安全地开展工作。"
+  }
+]

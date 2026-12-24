@@ -1,0 +1,20 @@
+en|Search in English or your language. The client stays unchanged.|Translate on hover|Allow Accessibility for this helper in System Settings, then point to an Antigravity button or menu.|No running client detected. Open Antigravity.
+zh-CN|输入英文或中文查找界面词条，不会修改客户端。|悬停翻译|在系统设置的“辅助功能”中允许本助手，再将鼠标移到 Antigravity 按钮或菜单上。|未检测到运行中的客户端，请打开 Antigravity。
+zh-TW|輸入英文或中文查詢介面詞彙，不會修改用戶端。|懸停翻譯|在系統設定的輔助使用中允許本程式，再指向 Antigravity 按鈕或選單。|未偵測到執行中的用戶端，請開啟 Antigravity。
+ja|英語または日本語で検索。アプリは変更されません。|カーソルで翻訳|システム設定のアクセシビリティで許可し、Antigravity のボタンかメニューを指してください。|Antigravity を起動してください。
+ko|영어나 한국어로 검색하세요. 앱은 변경되지 않습니다.|마우스 오버 번역|시스템 설정의 손쉬운 사용에서 허용하고 Antigravity 버튼이나 메뉴를 가리키세요.|Antigravity를 실행하세요.
+ru|Ищите на английском или русском. Клиент не меняется.|Перевод при наведении|Разрешите универсальный доступ в настройках системы и наведите курсор на кнопку или меню Antigravity.|Запустите Antigravity.
+es|Busca en inglés o español. El cliente no cambia.|Traducir al pasar el cursor|Permite el acceso en Accesibilidad en Ajustes del Sistema y apunta a un botón o menú de Antigravity.|Abre Antigravity.
+pt-BR|Pesquise em inglês ou português. O aplicativo não muda.|Traduzir ao apontar|Permita o acesso em Acessibilidade nos Ajustes do Sistema e aponte para um botão ou menu do Antigravity.|Abra o Antigravity.
+de|Auf Englisch oder Deutsch suchen. Die App bleibt unverändert.|Beim Zeigen übersetzen|Bedienungshilfen in den Systemeinstellungen erlauben und auf ein Menü oder eine Schaltfläche in Antigravity zeigen.|Antigravity öffnen.
+fr|Recherchez en anglais ou en français. Le client reste intact.|Traduire au survol|Autorisez l’accès dans Réglages Système, Accessibilité, puis pointez un bouton ou menu Antigravity.|Ouvrez Antigravity.
+vi|Tìm bằng tiếng Anh hoặc tiếng Việt. Ứng dụng không thay đổi.|Dịch khi di chuột|Cho phép Trợ năng trong Cài đặt hệ thống rồi trỏ vào nút hoặc menu Antigravity.|Mở Antigravity.
+tr|İngilizce veya Türkçe arayın. Uygulama değişmez.|Üzerine gelince çevir|Sistem Ayarları’nda Erişilebilirlik izni verin ve Antigravity düğmesini veya menüsünü işaret edin.|Antigravity’yi açın.
+id|Cari dalam bahasa Inggris atau Indonesia. Aplikasi tidak diubah.|Terjemahkan saat disorot|Izinkan Aksesibilitas di Pengaturan Sistem, lalu arahkan ke tombol atau menu Antigravity.|Buka Antigravity.
+it|Cerca in inglese o italiano. Il client resta invariato.|Traduci al passaggio|Consenti Accessibilità in Impostazioni di Sistema e punta a un pulsante o menu di Antigravity.|Apri Antigravity.
+th|ค้นหาเป็นอังกฤษหรือไทยโดยไม่เปลี่ยนแปลงแอป|แปลเมื่อวางเมาส์|อนุญาตการช่วยการเข้าถึงในการตั้งค่าระบบ แล้วชี้ที่ปุ่มหรือเมนู Antigravity|เปิด Antigravity
+pl|Szukaj po angielsku lub polsku. Aplikacja pozostaje bez zmian.|Tłumacz po wskazaniu|Zezwól na dostęp w ustawieniach dostępności systemu i wskaż przycisk lub menu Antigravity.|Otwórz Antigravity.
+uk|Шукайте англійською або українською. Клієнт не змінюється.|Переклад при наведенні|Дозвольте доступ у системних параметрах доступності та наведіть на кнопку або меню Antigravity.|Відкрийте Antigravity.
+nl|Zoek in het Engels of Nederlands. De app blijft ongewijzigd.|Vertalen bij aanwijzen|Sta toegankelijkheid toe in Systeeminstellingen en wijs een knop of menu in Antigravity aan.|Open Antigravity.
+ar|ابحث بالإنجليزية أو العربية دون تغيير التطبيق.|ترجمة عند التمرير|اسمح بتسهيلات الاستخدام في إعدادات النظام ثم أشر إلى زر أو قائمة في Antigravity.|افتح Antigravity.
+hi|अंग्रेज़ी या हिन्दी में खोजें। ऐप नहीं बदलेगा।|होवर पर अनुवाद|सिस्टम सेटिंग में ऐक्सेसिबिलिटी की अनुमति दें और Antigravity के बटन या मेनू पर कर्सर रखें।|Antigravity खोलें।

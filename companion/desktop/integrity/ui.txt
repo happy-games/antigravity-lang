@@ -1,0 +1,20 @@
+en|English|Select or drop one ZIP or EXE|Verify before opening. Files stay local.|Matches the signed release|Verification failed. Do not run.|Integrity checks do not replace malware scans.
+zh-CN|简体中文|选择或拖入一个 ZIP 或 EXE 文件|解压或运行前请先校验。文件不会上传。|与签名清单一致|校验失败，请勿运行|校验只确认文件与发布版本一致，不能代替病毒扫描。
+zh-TW|繁體中文|選取或拖入一個 ZIP 或 EXE 檔案|解壓縮或執行前請先驗證。檔案不會上傳。|與簽章清單相符|驗證失敗，請勿執行|完整性驗證無法取代病毒掃描。
+ja|日本語|ZIP または EXE を選択またはドロップ|開く前に検証してください。ファイルは送信されません。|署名済みの配布版と一致|検証失敗。実行しないでください。|検証はウイルススキャンの代わりにはなりません。
+ko|한국어|ZIP 또는 EXE 파일을 선택하거나 놓으세요|열기 전에 확인하세요. 파일은 업로드되지 않습니다.|서명된 배포본과 일치합니다|검증 실패. 실행하지 마세요.|무결성 확인은 악성 코드 검사를 대체하지 않습니다.
+ru|Русский|Выберите или перетащите ZIP или EXE|Проверяйте до открытия. Файлы не отправляются.|Соответствует подписанному выпуску|Ошибка проверки. Не запускайте.|Проверка целостности не заменяет антивирус.
+es|Español|Selecciona o arrastra un ZIP o EXE|Verifica antes de abrir. No se suben archivos.|Coincide con la versión firmada|Error de verificación. No lo ejecutes.|La verificación no sustituye al análisis antivirus.
+pt-BR|Português (Brasil)|Selecione ou arraste um ZIP ou EXE|Verifique antes de abrir. Nenhum arquivo é enviado.|Corresponde à versão assinada|Falha na verificação. Não execute.|A verificação não substitui a análise antivírus.
+de|Deutsch|ZIP- oder EXE-Datei auswählen oder ablegen|Vor dem Öffnen prüfen. Es wird nichts hochgeladen.|Entspricht der signierten Version|Prüfung fehlgeschlagen. Nicht ausführen.|Die Prüfung ersetzt keinen Virenscan.
+fr|Français|Sélectionnez ou déposez un ZIP ou EXE|Vérifiez avant ouverture. Aucun fichier envoyé.|Conforme à la version signée|Échec de la vérification. Ne pas exécuter.|Cette vérification ne remplace pas une analyse antivirus.
+vi|Tiếng Việt|Chọn hoặc thả một tệp ZIP hoặc EXE|Kiểm tra trước khi mở. Tệp không được tải lên.|Khớp với bản phát hành đã ký|Xác minh thất bại. Không chạy.|Kiểm tra tính toàn vẹn không thay thế việc quét vi-rút.
+tr|Türkçe|Bir ZIP veya EXE seçin ya da bırakın|Açmadan önce doğrulayın. Dosyalar yüklenmez.|İmzalı sürümle eşleşiyor|Doğrulama başarısız. Çalıştırmayın.|Bu kontrol virüs taramasının yerini tutmaz.
+id|Bahasa Indonesia|Pilih atau letakkan satu ZIP atau EXE|Periksa sebelum membuka. Berkas tidak diunggah.|Cocok dengan rilis bertanda tangan|Verifikasi gagal. Jangan jalankan.|Verifikasi tidak menggantikan pemindaian antivirus.
+it|Italiano|Seleziona o trascina un file ZIP o EXE|Verifica prima di aprire. Nessun file viene caricato.|Corrisponde alla versione firmata|Verifica fallita. Non eseguire.|La verifica non sostituisce la scansione antivirus.
+th|ไทย|เลือกหรือลากไฟล์ ZIP หรือ EXE มาวาง|ตรวจสอบก่อนเปิด ไม่มีการอัปโหลดไฟล์|ตรงกับรุ่นที่ลงนามไว้|ตรวจสอบไม่ผ่าน ห้ามเรียกใช้|การตรวจสอบนี้ไม่สามารถแทนการสแกนไวรัสได้
+pl|Polski|Wybierz lub upuść plik ZIP albo EXE|Sprawdź przed otwarciem. Plik pozostaje na urządzeniu.|Zgodny z podpisanym wydaniem|Błąd weryfikacji. Nie uruchamiaj.|Weryfikacja nie zastępuje skanowania antywirusowego.
+uk|Українська|Виберіть або перетягніть ZIP чи EXE|Перевірте перед відкриттям. Файли не надсилаються.|Відповідає підписаному випуску|Помилка перевірки. Не запускайте.|Перевірка не замінює антивірусне сканування.
+nl|Nederlands|Kies of sleep een ZIP- of EXE-bestand|Controleer vóór openen. Bestanden blijven lokaal.|Komt overeen met de ondertekende versie|Controle mislukt. Niet uitvoeren.|Deze controle vervangt geen virusscan.
+ar|العربية|اختر ملف ZIP أو EXE أو أفلته هنا|تحقق قبل الفتح. لا يتم رفع الملفات.|يطابق الإصدار الموقّع|فشل التحقق. لا تشغّل الملف.|لا يغني التحقق من السلامة عن فحص الفيروسات.
+hi|हिन्दी|ZIP या EXE फ़ाइल चुनें या यहाँ छोड़ें|खोलने से पहले जाँचें। फ़ाइल अपलोड नहीं होती।|हस्ताक्षरित संस्करण से मेल खाता है|जाँच विफल। न चलाएँ।|यह जाँच वायरस स्कैन का विकल्प नहीं है।

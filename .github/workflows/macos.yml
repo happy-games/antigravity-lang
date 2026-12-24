@@ -1,0 +1,17 @@
+name: Build macOS preview
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: bash companion/build-mac.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: macOS-preview
+          path: dist/Antigravity-Lang-macOS-Preview.zip
+          if-no-files-found: error

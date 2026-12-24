@@ -1,0 +1,71 @@
+<!doctype html><html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Antigravity Lang · Verify</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0c141d;color:#effafa;font:16px/1.6 system-ui,sans-serif}
+main{margin:6vh auto;padding:20px;max-width:680px}header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+h1{font-size:22px}select{color:inherit;background:#1e313e;border:1px solid #486071;padding:9px;border-radius:8px}
+label{display:block;padding:46px 16px;border:2px dashed #61ceb6;border-radius:20px;background:#132c34;text-align:center;cursor:pointer;margin:24px 0}
+label:hover,label:focus-within{background:#1c4148}input{max-width:100%;font:inherit;margin-top:16px}
+small,p{color:#bed0dc}code,output{display:block;overflow-wrap:anywhere;white-space:pre-wrap}output{font-weight:bold}
+[data-state=pass]{color:#89f5ca}[data-state=fail]{color:#ffae9b}code{color:#9abaca;font-size:13px}
+</style></head>
+<body><main><header><h1>Antigravity Lang · 0.2.7 / 2.6.6</h1><select id="lang" aria-label="Language"></select></header>
+<p id="help"></p><label id="drop"><strong id="title"></strong><br><input type="file" id="pick" disabled></label>
+<output role="status" id="status"></output><code dir="ltr" id="result"></code>
+<p id="warning"></p><small>ECDSA P-256 · SHA-256</small><code dir="ltr">@@FINGERPRINT@@</code></main>
+<script>
+'use strict';
+const raw='@@INDEX@@',sig='@@SIG@@',pub='@@PUBLIC@@';
+const messages=@@UI@@;
+const el=id=>document.getElementById(id);
+function locale(tag){
+ const code=tag.split('-')[0];
+ if(code==='zh')return /hant|tw|hk|mo/i.test(tag)?'zh-TW':'zh-CN';
+ if(code==='pt')return 'pt-BR';
+ return Object.hasOwn(messages,code)?code:'en';
+}
+for(const [code,values] of Object.entries(messages))el('lang').add(new Option(values[0],code));
+el('lang').value=locale(navigator.language);
+let files=null,phase='busy',run=0;
+function render(){
+ const code=el('lang').value,[name,title,help,pass,fail,warning]=messages[code];
+ document.documentElement.lang=code;document.documentElement.dir=code==='ar'?'rtl':'ltr';
+ el('title').textContent=title;el('help').textContent=help;el('warning').textContent=warning;
+ el('status').dataset.state=phase;
+ el('status').textContent=({busy:'⏳ …',ready:'',fail:'✕ '+fail,pass:'✓ '+pass})[phase];
+}
+el('lang').onchange=render;
+const bytes=s=>Uint8Array.from(atob(s),v=>v.charCodeAt(0));
+async function hash(buf){
+ return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',buf)),n=>n.toString(16).padStart(2,'0')).join('');
+}
+async function init(){
+ render();
+ try{
+  const key=await crypto.subtle.importKey('spki',bytes(pub),{name:'ECDSA',namedCurve:'P-256'},false,['verify']);
+  if(!await crypto.subtle.verify({name:'ECDSA',hash:'SHA-256'},key,bytes(sig),bytes(raw))||
+     await hash(bytes(raw))!=='@@HASH@@')throw Error();
+  files=JSON.parse(new TextDecoder().decode(bytes(raw))).files;
+  el('pick').disabled=false;phase='ready';
+ }catch{phase='fail'}
+ render();
+}
+async function check(file){
+ const id=++run;
+ phase='busy';el('result').textContent='';render();
+ try{
+  if(!files||!file||!Object.hasOwn(files,file.name)||file.size!==files[file.name].bytes)throw Error();
+  const actual=await hash(await file.arrayBuffer());
+  if(id!==run)return;
+  el('result').textContent=file.name+'\nSHA-256  '+actual;
+  phase=actual===files[file.name].sha256?'pass':'fail';
+ }catch{if(id!==run)return;phase='fail'}
+ render();
+}
+el('pick').onchange=e=>check(e.target.files[0]);
+document.ondragover=e=>e.preventDefault();
+document.ondrop=e=>{e.preventDefault();el('pick').value='';check(e.dataTransfer.files.length===1?e.dataTransfer.files[0]:null)};
+init();
+</script></body></html>

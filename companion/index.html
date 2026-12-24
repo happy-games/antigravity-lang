@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Antigravity Lang</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0c141b;color:#ecf6fb;font:15px/1.55 system-ui,sans-serif;color-scheme:dark}
+main{max-width:960px;margin:auto;padding:0 clamp(15px,4vw,46px) 36px}
+header,nav,section,article,label{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{padding:24px 0 16px}strong{font-size:19px;letter-spacing:-.5px}
+button,select,input{font:inherit;color:inherit;background:#192934;border:1px solid #354a56;border-radius:10px;padding:8px 12px;cursor:pointer}
+button:hover,select:hover{background:#26404b}button:focus-visible,select:focus-visible,input:focus{outline:2px solid #7ee5c9}
+header button,nav span{margin-inline-start:auto}p{margin:0;color:#b3c8d4}nav{margin:12px 0}nav span,summary{color:#83e5c8}
+input[type=search]{width:100%;padding:14px 16px;cursor:text;background:#101d26;font-size:17px}
+section{position:sticky;top:0;background:#0c141b;z-index:1;padding:14px 0}
+article{align-items:baseline;border-bottom:1px solid #213541;gap:6px 24px;padding:15px 6px;overflow-wrap:anywhere}
+article span{flex:1 1 190px;color:#c0d1dd}article b{flex:1 1 190px;font-weight:550}
+#hover{background:#123436;padding:14px;border:1px solid #2d625e;border-radius:14px;margin-top:15px}
+#hover article{border:0;padding:6px 0}#hover b{color:#97f7d8}
+input[type=checkbox]{width:18px;height:18px;accent-color:#86ebcb}
+dialog{max-width:min(92vw,620px);border:1px solid #395464;background:#12212b;border-radius:18px;padding:24px;overflow-wrap:anywhere}
+dialog::backdrop{background:#000a}dialog p,details{margin:16px 0}summary{cursor:pointer}pre{white-space:pre-wrap;font:inherit}
+#list{border-top:1px solid #36515c}small{color:#a1bfcd}
+@media(max-width:490px){article span,article b{flex-basis:100%}nav span{font-size:13px}}
+</style></head>
+<body><main>
+<header><img alt="" width="36" height="36" src="data:image/png;base64,LOGO_DATA"><strong>Antigravity Lang</strong><button id="about"></button></header>
+<nav><label><b id="language"></b><select id="lang"></select></label><span id="coverage"></span></nav>
+<p id="tip"></p>
+<div id="hover" hidden><label><input type="checkbox" id="enabled"><b id="hoverTitle"></b></label><small id="state" role="status"></small><div id="match" aria-live="polite"></div></div>
+<section><input id="query" type="search" autocomplete="off" spellcheck="false" maxlength="250"><small id="count" role="status"></small></section>
+<div id="list"></div>
+<dialog id="info"><form method="dialog"><button id="close"></button></form>
+<a href="https://ko-fi.com/I4B52D1290" target="_blank" rel="noopener noreferrer" style="border-radius:20px;padding:7px 14px;color:#23100a;font-weight:bold;background:#ff6433;display:inline-flex;gap:8px;align-items:center"><img alt="" src="data:image/png;base64,CUP_DATA" width="22" height="18"><span id="support"></span> · Ko-fi</a>
+<details><summary>Ko-fi · QR</summary><img width="164" height="164" alt="AXZEN · Ko-fi QR" src="data:image/png;base64,QR_DATA"></details>
+<h2>Antigravity Lang · 0.1.0</h2><div dir="ltr">© 2026 AXZEN (@happy-games)<br>https://github.com/happy-games/antigravity-lang</div>
+<h3 id="terms"></h3><p id="scope"></p><p id="credit"></p><p id="limits"></p>
+<details><summary id="license"></summary><pre dir="ltr" id="original" lang="zh-CN"></pre></details></dialog>
+</main>
+<script>
+'use strict';
+const data=/*DATA*/;
+const el=id=>document.getElementById(id);
+const native=window.webkit?.messageHandlers?.lookup;
+const languages=Object.keys(data.packs);
+function detect(tag){
+ const code=tag.toLowerCase().split('-')[0];
+ if(code==='zh')return /hant|tw|hk|mo/i.test(tag)?'zh-TW':'zh-CN';
+ if(code==='pt')return 'pt-BR';
+ return languages.includes(code)?code:'en';
+}
+const system=detect(navigator.language);
+let selected=system,hit=-1,status='';
+try{const saved=localStorage.getItem('agl-language');if(languages.includes(saved))selected=saved}catch{}
+function row(i){
+ const a=document.createElement('article'),s=document.createElement('span'),b=document.createElement('b');
+ s.lang='en';s.dir='ltr';s.textContent=data.keys[i];
+ b.dir='auto';b.textContent=data.packs[selected].entries[i]||data.keys[i];
+ a.append(s,b);return a;
+}
+const priority=['New Conversation','Settings','Projects','Models & Usage','Permissions','Plugins','Keyboard Shortcuts'];
+const order=[...data.keys.keys()].sort((a,b)=>((priority.indexOf(data.keys[a])+1||99))-((priority.indexOf(data.keys[b])+1||99)));
+function search(){
+ const q=el('query').value.trim().toLowerCase(),p=data.packs[selected];
+ const results=order.filter(i=>[data.keys[i],p.entries[i]].some(v=>v.toLowerCase().includes(q)));
+ if(q)results.sort((a,b)=>Number(data.keys[b].toLowerCase()===q)-Number(data.keys[a].toLowerCase()===q));
+ el('list').replaceChildren(...results.map(row));
+ el('count').textContent=results.length?results.length+' / '+data.keys.length:p.labels['No Results'];
+}
+function showHit(index,reason){
+ hit=index;status=reason;
+ const p=data.packs[selected];
+ el('match').replaceChildren(...(index>=0&&index<data.keys.length?[row(index)]:[]));
+ el('state').textContent=reason==='missing'?p.tip[3]:reason==='permission'?p.tip[2]:reason==='idle'?p.labels.Search+'…':'';
+}
+function render(){
+ const p=data.packs[selected],l=p.labels;
+ document.documentElement.lang=selected;document.documentElement.dir=selected==='ar'?'rtl':'ltr';
+ el('lang').value=selected;el('query').placeholder=l.Search+'…';el('query').setAttribute('aria-label',l.Search);
+ el('language').textContent=l.Language;el('about').textContent=l.About;el('close').textContent=l.Close;
+ el('tip').textContent=p.tip[0];el('hoverTitle').textContent=p.tip[1];
+ el('coverage').textContent=p.count+' / '+data.keys.length+' · '+(100*p.count/data.keys.length).toFixed(1)+'%';
+ for(const k of ['terms','scope','credit','limits','support'])el(k).textContent=p.legal[k];
+ el('license').textContent=l.License+' · 中文';el('original').textContent=data.license;
+ showHit(hit,status);search();
+}
+for(const code of languages)el('lang').add(new Option((code===system?'★ ':'')+data.packs[code].name,code));
+el('lang').onchange=e=>{selected=e.target.value;try{localStorage.setItem('agl-language',selected)}catch{}render()};
+el('query').oninput=()=>{search();window.scrollTo(0,0)};
+el('about').onclick=()=>el('info').showModal();
+if(native){el('hover').hidden=false;el('enabled').onchange=e=>{showHit(-1,'');native.postMessage(e.target.checked)}}
+render();
+</script></body></html>

@@ -1,0 +1,49 @@
+name: Native release checks 0.2.7
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Public release tag containing the six ZIPs and the verification kit
+        required: true
+        default: v0.2.7
+permissions: {}
+jobs:
+  smoke:
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-2025, windows-11-arm, macos-15-intel, macos-15, ubuntu-24.04, ubuntu-24.04-arm]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - name: Fetch and authenticate the kit before extracting it
+        shell: bash
+        env:
+          TAG: ${{ inputs.tag }}
+        run: |
+          set -eu
+          python3 - <<'PY'
+          import hashlib, os, platform, sys, urllib.request, urllib.parse, zipfile
+          from pathlib import Path
+          base='https://github.com/'+os.environ['GITHUB_REPOSITORY']+'/releases/download/'+urllib.parse.quote(os.environ['TAG'],safe='')+'/'
+          kit=Path('Antigravity-Lang-Verification-Kit-0.2.7.zip')
+          urllib.request.urlretrieve(base+kit.name,kit)
+          if hashlib.sha256(kit.read_bytes()).hexdigest()!='60df219f0f0ff77d906fb5c36b2c0b7a732d6e3b743388a125d132f0211dadfc':
+              sys.exit('Untrusted verification kit')
+          with zipfile.ZipFile(kit) as z:
+              z.extractall('checks')
+          system={'win32':'Windows','darwin':'macOS','linux':'Linux'}[sys.platform]
+          arch='arm64' if platform.machine().lower() in ('arm64','aarch64') else 'x64'
+          name=f'Antigravity-Lang-0.2.7-{system}-{arch}.zip'
+          urllib.request.urlretrieve(base+name,Path('checks')/name)
+          PY
+      - name: Verify ZIP, check extracted tree and run the isolated UI probe
+        shell: bash
+        run: |
+          set -eu
+          script=checks/companion/desktop/integrity/native.py
+          if [[ "$RUNNER_OS" == Linux ]]; then
+            xvfb-run -a python3 "$script" checks
+          else
+            python3 "$script" checks
+          fi

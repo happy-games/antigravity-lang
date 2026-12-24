@@ -1,0 +1,9 @@
+bb6a531683bf92d70df97b69e09f605cb164b60606228dfe2f814b488ad54218  Antigravity-Lang-0.2.7-Linux-arm64.zip
+3cdf15e06a9fa5652d0923280bca201f70729165479f71681ba9b8c55f2857f4  Antigravity-Lang-0.2.7-Linux-x64.zip
+145a69d7e3f0ddb9163e1cf8b051e457c9f7b9421b85dd4094288aa6301438a4  Antigravity-Lang-0.2.7-macOS-arm64.zip
+5a5501a9d7df72e850b3a0a0474a3dd2291006d02ea4d3dbd6e90bac823867c1  Antigravity-Lang-0.2.7-macOS-x64.zip
+046ec52813dd8e8481bc28620820a3401d140e6048b1431f3371bae4efe8bae9  Antigravity-Lang-0.2.7-Source.zip
+1dddb4414567129fde89e9e9fa69c2cf060d63fab2133b7508cafa7b55c14386  Antigravity-Lang-0.2.7-Windows-arm64.zip
+e767cc2855558d6e71fbdcc3a9fcc911447a8ab383bddb26c467334f7e3b1456  Antigravity-Lang-0.2.7-Windows-x64.zip
+6e18733ff8ddd75c5ed449c46e8db2689dfa1143f4be61a44ee2b2f4401d7227  Antigravity-Lang-2.6.6.exe
+3bde39e504cc2e7216b79af6066bd820dfa8786efe337ea54a63e769f5865303  Antigravity-Lang-2.6.6-Source.zip
