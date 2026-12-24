@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/happy-games/antigravity-lang/releases/latest"><strong>下载 · Download</strong></a>　·　
+  <a href="#downloads"><strong>下载 · Download</strong></a>　·　<a href="README.en.md">English</a>　·　
   <a href="companion/desktop/README.md">使用指南</a>　·　
   <a href="companion/desktop/integrity/README-Verify.txt">校验文件</a>　·　
   <a href="https://github.com/happy-games/antigravity-lang/issues/new/choose"><strong>联系作者 · Feedback</strong></a>
@@ -27,17 +27,39 @@
 
 <p align="center">非官方工具　·　源码公开　·　仅限非商业使用</p>
 
-## 选择适合你的版本
+<a name="downloads"></a>
 
-| 选择版本 / Edition | 适用系统 | 用途 |
-| --- | --- | --- |
-| Companion 0.2.7 | Windows、macOS、Linux（x64 / ARM64） | 离线查询和收藏 927 个界面词条，支持 20 种语言，不修改官方客户端。 |
-| Windows Patch 2.6.6 | Windows x64 | 修改客户端资源以切换语言。仅限已获授权者，请先阅读下方风险说明。 |
+## 选择下载
 
-Companion is a standalone offline glossary. Only the Windows x64 patch changes the client. Companion has been launch-tested on Windows x64. The other five targets have passed package checks only. The macOS builds are not notarized.
+**只想看懂英文菜单？** 选 Companion。它能离线查询和收藏 927 个界面词条，支持 20 种语言，不修改 Antigravity。想把客户端界面切换成中文，请先阅读 [Windows x64 补丁说明](#patch)。
+
+| Companion 0.2.7 | x64 | ARM64 |
+| :--- | :---: | :---: |
+| **Windows** | [x64 ZIP](https://github.com/happy-games/antigravity-lang/releases/download/v0.2.7/Antigravity-Lang-0.2.7-Windows-x64.zip) | [ARM64 ZIP](https://github.com/happy-games/antigravity-lang/releases/download/v0.2.7/Antigravity-Lang-0.2.7-Windows-arm64.zip) |
+| **macOS** | [Intel ZIP](https://github.com/happy-games/antigravity-lang/releases/download/v0.2.7/Antigravity-Lang-0.2.7-macOS-x64.zip) | [Apple silicon ZIP](https://github.com/happy-games/antigravity-lang/releases/download/v0.2.7/Antigravity-Lang-0.2.7-macOS-arm64.zip) |
+| **Linux** | [x64 ZIP](https://github.com/happy-games/antigravity-lang/releases/download/v0.2.7/Antigravity-Lang-0.2.7-Linux-x64.zip) | [ARM64 ZIP](https://github.com/happy-games/antigravity-lang/releases/download/v0.2.7/Antigravity-Lang-0.2.7-Linux-arm64.zip) |
+
+<details>
+<summary>不知道该选 x64 还是 ARM64？</summary>
+
+- **Windows**　打开「设置 → 系统 → 系统信息」，查看「系统类型」。基于 x64 的处理器选 x64，基于 ARM 的处理器选 ARM64。
+- **macOS**　打开苹果菜单 →「关于本机」。M 系列芯片选 Apple silicon，Intel 处理器选 Intel。
+- **Linux**　在终端运行 `uname -m`。`x86_64` 选 x64，`aarch64` 或 `arm64` 选 ARM64。
+
+</details>
+
+**首次使用**　先[下载校验工具](https://github.com/happy-games/antigravity-lang/releases/download/v0.2.7/Antigravity-Lang-Verification-Kit-0.2.7.zip)，按[校验说明](companion/desktop/integrity/README-Verify.txt)核对文件，再完整解压对应的 ZIP。打开助手，选择语言，试着搜索 `Settings`。点 ☆ 就能收藏词条。
+
+> Companion 已在 Windows x64 启动测试。其余五个架构仅完成包级检查，macOS 版本未经公证。请勿关闭系统安全保护。
+
+<details>
+<summary>查看校验工具包的 SHA-256</summary>
 
 校验工具包 `Antigravity-Lang-Verification-Kit-0.2.7.zip` 的 SHA-256 为 `60df219f0f0ff77d906fb5c36b2c0b7a732d6e3b743388a125d132f0211dadfc`。请通过独立可信渠道复核，再使用工具包中的 Verify.html 校验下载文件。发行清单签名与操作系统代码签名不同。
 
+</details>
+
+[全部发行文件](https://github.com/happy-games/antigravity-lang/releases/latest) · [源码与构建](#从源码运行) · [参与翻译](#参与翻译)
 
 <h2 align="center">联系作者 · Feedback</h2>
 
@@ -52,6 +74,8 @@ Companion is a standalone offline glossary. Only the Windows x64 patch changes t
   可以先<a href="https://github.com/happy-games/antigravity-lang/issues">查看已有反馈</a>，遇到相同问题可直接补充。<br>
   GitHub Issues 公开可见。请隐去邮箱、密钥、私人路径和对话内容。
 </p>
+
+<a name="patch"></a>
 
 ## Windows x64 补丁
 
@@ -83,10 +107,10 @@ Use the [latest official Google release](https://antigravity.google/download/) a
 
 ## 下载与使用（安装和更新仅限已获授权者）
 
-1. 在本仓库的 **Releases** 中下载 `Antigravity-Lang-2.6.6.exe`。Windows x64 用户只需这一个文件，无需安装 Python。发布包另附 `Antigravity-Lang-2.6.6-SHA256SUMS.txt` 供核对。
+1. 下载 [Windows x64 补丁 v2.6.6（EXE）](https://github.com/happy-games/antigravity-lang/releases/download/v0.2.7/Antigravity-Lang-2.6.6.exe)，按[校验说明](companion/desktop/integrity/README-Verify.txt)验证文件。Windows x64 用户只需这一个文件，无需安装 Python。发布包另附 `Antigravity-Lang-2.6.6-SHA256SUMS.txt` 供核对。
 2. 保存工作并完全退出 Antigravity，包括托盘进程。双击 Antigravity Lang。如果客户端仍在运行，退出后点击「刷新状态」。
 3. 核对客户端路径。助手自动检查常见安装目录、版本子目录和 Windows 注册路径。仅有一套兼容客户端时显示版本和路径。检测不到或有多套安装时，可点「选择文件夹」指定安装目录或 resources 目录，也可用「选择客户端」指定 `resources\app.asar` 或 `Antigravity.exe`。
-4. 首次启动按 Windows 显示语言推荐，未匹配时默认英文。在底部「助手与安装语言」中选择初始语言，点击「安装补丁」或「更新补丁」，确认路径。完成后重新打开 Antigravity。只有已获授权的用户才能勾选确认并继续。命令行 patch 需明确传入 `--authorized`，查询和还原无需此参数。
+4. 首次启动按 Windows 显示语言推荐，未匹配时默认英文。点击右上角的语言按钮，选择初始语言，点击「安装补丁」或「更新补丁」，确认路径。完成后重新打开 Antigravity。只有已获授权的用户才能勾选确认并继续。命令行 patch 需明确传入 `--authorized`，查询和还原无需此参数。
 5. 如需恢复，完全退出客户端，点击「刷新状态」，再到「补丁管理」点击「卸载补丁并还原」。还原后再次打开客户端即可。
 
 助手会读取 EXE 的产品名、厂商及版本，并与资源包的应用名称、版本、主文件和界面入口交叉核对。选择错误时停止操作。位置检查不能代替数字签名验证，也不代表已确认是最新版本。
@@ -99,12 +123,12 @@ Use the [latest official Google release](https://antigravity.google/download/) a
 
 ## 切换语言
 
-- 助手在底部语言菜单中用 ★ 标出推荐语言。手动选择后，助手将语言代码保存在自己的 `%LOCALAPPDATA%\Antigravity Lang\language.txt`，下次启动优先读取。客户端的实时选择单独保存在本地。
+- 助手在语言菜单中用 ★ 标出推荐语言。手动选择后，助手将语言代码保存在自己的 `%LOCALAPPDATA%\Antigravity Lang\language.txt`，下次启动优先读取。客户端的实时选择单独保存在本地。
 - 助手和客户端的语言菜单均显示固定界面词条覆盖率。EN 表示英文原文。统计只计算有非空译文的固定词条，未收录或空白的译文回退到英文。该比例不包含动态提示、插件简介、助手文案或许可证，也不代表翻译准确率。
 
 - 客户端内按 **Ctrl + Alt + K** 打开语言菜单，选择后立即生效。再次启动优先使用该安装语言下上次所选的语言。
 - **Ctrl + Alt + L** 在所选语言与英文之间切换。尚未选过翻译语言时，英文默认切换到简体中文。切换语言不会卸载补丁。
-- 只打开一个客户端主窗口时，可在助手中点击「刷新状态」，然后点击「选择客户端语言」或「切换英文 / 上次语言」。底部的「助手与安装语言」只影响助手和下次安装的初始语言。
+- 只打开一个客户端主窗口时，可在助手中点击「刷新状态」，然后点击「选择客户端语言」或「切换英文 / 上次语言」。「助手与安装语言」只影响助手和下次安装的初始语言。
 - 助手中按 **F5** 刷新，**Ctrl + O** 选择文件，**Tab** 切换按钮，**空格** 或 **Enter** 激活。
 - 原生检查更新弹窗仅安装简体中文时使用中文，其他安装语言保留英文，不随快捷键切换。
 
@@ -152,11 +176,15 @@ Use the [latest official Google release](https://antigravity.google/download/) a
 - 程序本地运行。译文通过界面文本匹配生效，界面更新、动态内容和第三方内容可能保留英文。发现误译时请附上客户端版本、操作路径和脱敏截图。
 - Windows 版本没有数字签名。下载后可以用 PowerShell 的 `Get-FileHash .\Antigravity-Lang-2.6.6.exe -Algorithm SHA256` 与发布页的校验值比对。
 
-## 工作原理
+<details>
+<summary>开发者说明 · 工作原理</summary>
+
 
 `patcher.py` 识别 HTML 入口或受支持的主窗口预加载脚本，`asar_util.py` 负责归档读取、重打包和完整性信息。脚本保留未更改文件的内容，更新原生检查更新对话框的两个固定字符串。还原时先校验备份，在同一目录写入并验证临时副本，再替换目标，最后对比整个文件的 SHA-256。
 
 `i18n_inject.js` 使用 MutationObserver 处理界面文本和部分属性。它会跳过已识别的代码、编辑器、终端和消息区域。`dict.json` 存放固定词条和特定页面翻译，`marketplace.json` 保存插件卡片原文和译文。插件名和命令标识保留原样。其他语言使用 `locales/<语言代码>.json` 的英文原文到译文映射。简体中文的助手词条单独保存在 `locales/zh-CN.json`。词典随 EXE 打包，修改后请从源码启动或重新构建。
+
+</details>
 
 ## 参与翻译
 
@@ -191,11 +219,11 @@ python -m venv .venv
 
 构建产物位于 `dist/`。将源码包解压后的文件放入仓库根目录，EXE、源码压缩包和校验文件作为 Release 附件。不要上传本机的客户端、备份、配置、虚拟环境、构建缓存或日志。
 
+可选的 RTL 布局测试需要将环境变量 `ANTIGRAVITY_TEST_BROWSER` 设为本机 Chrome 或 Edge 可执行文件的完整路径，再运行 `python -m unittest test_rtl`。测试使用临时浏览器配置和本地页面，不需要登录。
+
 ## 许可
 
 允许非商业使用、修改和免费再分发，须保留原作者、原项目完整网址及许可，修改版须标注改动。未经权利人另行书面许可，禁止商用。详见 [LICENSE](LICENSE)。第三方组件适用各自的许可，见 [第三方声明](THIRD_PARTY_NOTICES.txt)。
-
-可选的 RTL 布局测试需要将环境变量 `ANTIGRAVITY_TEST_BROWSER` 设为本机 Chrome 或 Edge 可执行文件的完整路径，再运行 `python -m unittest test_rtl`。测试使用临时浏览器配置和本地页面，不需要登录。
 
 
 <p align="center">
