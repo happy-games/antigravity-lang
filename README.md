@@ -1,6 +1,33 @@
-# Antigravity Lang · 反重力语言助手
+<p align="center">
+  <img src="assets/logo.png" width="92" alt="Antigravity Lang">
+</p>
+<h1 align="center">Antigravity Lang · 反重力语言助手</h1>
+<p align="center">
+  <strong>用熟悉的语言查找 Google Antigravity 菜单、按钮和设置</strong><br>
+  Offline glossary for Windows, macOS and Linux · Optional Windows x64 language patch
+</p>
 
-[下载 / Releases](https://github.com/happy-games/antigravity-lang/releases/tag/v0.2.7) · [Companion 使用说明](companion/desktop/README.md) · [文件校验](companion/desktop/integrity/README-Verify.txt)
+<p align="center">
+  <a href="https://github.com/happy-games/antigravity-lang/releases/latest"><img alt="Companion" src="https://img.shields.io/github/v/release/happy-games/antigravity-lang?label=Companion&amp;color=7357ed"></a>
+  <a href="https://github.com/happy-games/antigravity-lang/releases/tag/v0.2.7"><img alt="Windows Patch 2.6.6" src="https://img.shields.io/badge/Windows_Patch-2.6.6-4875cf"></a>
+  <a href="https://github.com/happy-games/antigravity-lang/releases"><img alt="Release downloads" src="https://img.shields.io/github/downloads/happy-games/antigravity-lang/total?color=168875"></a>
+  <a href="https://github.com/happy-games/antigravity-lang/stargazers"><img alt="GitHub Stars" src="https://img.shields.io/github/stars/happy-games/antigravity-lang?style=flat&amp;label=Stars&amp;color=ba7416&amp;logo=github"></a>
+  <br>
+  <a href="https://github.com/happy-games/antigravity-lang/tree/main/locales"><img alt="20 languages" src="https://img.shields.io/badge/Languages-20-7357ed"></a>
+  <a href="https://github.com/happy-games/antigravity-lang/blob/main/companion/desktop/integrity/README-Verify.txt"><img alt="Signed manifest" src="https://img.shields.io/badge/SHA--256-Verified_files-168875"></a>
+  <a href="https://github.com/happy-games/antigravity-lang/blob/main/LICENSE"><img alt="Non-commercial license" src="https://img.shields.io/badge/License-Non--commercial-675784"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/happy-games/antigravity-lang/releases/latest"><strong>下载 · Download</strong></a>　·　
+  <a href="companion/desktop/README.md">使用指南</a>　·　
+  <a href="companion/desktop/integrity/README-Verify.txt">校验文件</a>　·　
+  <a href="https://github.com/happy-games/antigravity-lang/issues/new/choose"><strong>联系作者 · Feedback</strong></a>
+</p>
+
+<p align="center">非官方工具　·　源码公开　·　仅限非商业使用</p>
+
+## 选择适合你的版本
 
 | 选择版本 / Edition | 适用系统 | 用途 |
 | --- | --- | --- |
@@ -11,20 +38,27 @@ Companion is a standalone offline glossary. Only the Windows x64 patch changes t
 
 校验工具包 `Antigravity-Lang-Verification-Kit-0.2.7.zip` 的 SHA-256 为 `60df219f0f0ff77d906fb5c36b2c0b7a732d6e3b743388a125d132f0211dadfc`。请通过独立可信渠道复核，再使用工具包中的 Verify.html 校验下载文件。发行清单签名与操作系统代码签名不同。
 
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/I4B52D1290)
 
-<details>
-<summary>扫码支持 AXZEN · Support AXZEN via QR code</summary>
+<h2 align="center">联系作者 · Feedback</h2>
 
-<a href="https://ko-fi.com/I4B52D1290"><img src="assets/kofi-qr.png" width="205" height="205" alt="AXZEN · Ko-fi QR"></a>
+<p align="center">
+  有建议、遇到问题或发现翻译不准确？在 GitHub 上告诉 <a href="https://github.com/happy-games">AXZEN (@happy-games)</a>。<br>
+  <a href="https://github.com/happy-games/antigravity-lang/issues/new?template=feature.md"><strong>功能建议 · Suggest a feature</strong></a>　·　
+  <a href="https://github.com/happy-games/antigravity-lang/issues/new?template=bug.md"><strong>报告问题 · Report a bug</strong></a>　·　
+  <a href="https://github.com/happy-games/antigravity-lang/issues/new?template=translation.md"><strong>翻译纠错 · Fix a translation</strong></a>
+</p>
 
-</details>
+<p align="center">
+  可以先<a href="https://github.com/happy-games/antigravity-lang/issues">查看已有反馈</a>，遇到相同问题可直接补充。<br>
+  GitHub Issues 公开可见。请隐去邮箱、密钥、私人路径和对话内容。
+</p>
+
+## Windows x64 补丁
 
 Unofficial language switcher for the Google Antigravity desktop app on Windows x64. Choose from 20 languages, including the original English. Press **Ctrl + Alt + K** in Antigravity to select a language and **Ctrl + Alt + L** to toggle English. Many translations are machine-generated drafts. Missing entries fall back to English.
 
 适用于 Windows x64 的 Google Antigravity 桌面应用。提供 20 种语言选项，支持切换语言和还原原版。此补丁仅适用于 Windows。
 
-**非官方工具 · 源码公开 · 仅限非商业使用**  
 > 原作者：AXZEN（@happy-games）  
 > 原项目：https://github.com/happy-games/antigravity-lang  
 > 版权所有 © 2026 AXZEN  
@@ -157,10 +191,21 @@ python -m venv .venv
 
 构建产物位于 `dist/`。将源码包解压后的文件放入仓库根目录，EXE、源码压缩包和校验文件作为 Release 附件。不要上传本机的客户端、备份、配置、虚拟环境、构建缓存或日志。
 
-如果这个工具对你有帮助，欢迎在 [GitHub 项目主页](https://github.com/happy-games/antigravity-lang) 点亮 Star。
-
 ## 许可
 
 允许非商业使用、修改和免费再分发，须保留原作者、原项目完整网址及许可，修改版须标注改动。未经权利人另行书面许可，禁止商用。详见 [LICENSE](LICENSE)。第三方组件适用各自的许可，见 [第三方声明](THIRD_PARTY_NOTICES.txt)。
 
 可选的 RTL 布局测试需要将环境变量 `ANTIGRAVITY_TEST_BROWSER` 设为本机 Chrome 或 Edge 可执行文件的完整路径，再运行 `python -m unittest test_rtl`。测试使用临时浏览器配置和本地页面，不需要登录。
+
+
+<p align="center">
+  如果这个工具对你有帮助，欢迎点亮 Star 或支持作者。<br><br>
+  <a href="https://ko-fi.com/I4B52D1290"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support AXZEN on Ko-fi"></a>
+</p>
+
+<details>
+<summary>扫码支持 AXZEN · Support AXZEN via QR code</summary>
+
+<p align="center"><a href="https://ko-fi.com/I4B52D1290"><img src="assets/kofi-qr.png" width="205" height="205" alt="AXZEN · Ko-fi QR"></a></p>
+
+</details>
