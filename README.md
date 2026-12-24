@@ -199,7 +199,7 @@ python -m venv .venv
 
 
 <p align="center">
-  如果这个工具对你有帮助，欢迎点亮 Star 或支持作者。<br><br>
+  如果这个工具对你有帮助，欢迎点亮 Star ⭐ 或支持作者。<br><br>
   <a href="https://ko-fi.com/I4B52D1290"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support AXZEN on Ko-fi"></a>
 </p>
 
