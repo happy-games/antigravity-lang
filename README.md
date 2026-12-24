@@ -2,6 +2,14 @@
   <img src="assets/logo.png" width="92" alt="Antigravity Lang">
 </p>
 <h1 align="center">Antigravity Lang · 反重力语言助手</h1>
+
+<p align="center" dir="ltr">
+  <a href="https://github.com/happy-games/antigravity-lang/blob/main/README.en.md">English</a> · <strong>简体中文</strong> · <a href="https://github.com/happy-games/antigravity-lang/blob/main/docs/i18n/zh-TW.md">繁體中文</a> · <a href="https://github.com/happy-games/antigravity-lang/blob/main/docs/i18n/ja.md">日本語</a> · <a href="https://github.com/happy-games/antigravity-lang/blob/main/docs/i18n/ko.md">한국어</a><br>
+  <a href="https://github.com/happy-games/antigravity-lang/blob/main/docs/i18n/ru.md">Русский</a> · <a href="https://github.com/happy-games/antigravity-lang/blob/main/docs/i18n/es.md">Español</a> · <a href="https://github.com/happy-games/antigravity-lang/blob/main/docs/i18n/pt-BR.md">Português (Brasil)</a> · <a href="https://github.com/happy-games/antigravity-lang/blob/main/docs/i18n/de.md">Deutsch</a> · <a href="https://github.com/happy-games/antigravity-lang/blob/main/docs/i18n/fr.md">Français</a><br>
+  <a href="https://github.com/happy-games/antigravity-lang/blob/main/docs/i18n/vi.md">Tiếng Việt</a> · <a href="https://github.com/happy-games/antigravity-lang/blob/main/docs/i18n/tr.md">Türkçe</a> · <a href="https://github.com/happy-games/antigravity-lang/blob/main/docs/i18n/id.md">Bahasa Indonesia</a> · <a href="https://github.com/happy-games/antigravity-lang/blob/main/docs/i18n/it.md">Italiano</a> · <a href="https://github.com/happy-games/antigravity-lang/blob/main/docs/i18n/th.md">ไทย</a><br>
+  <a href="https://github.com/happy-games/antigravity-lang/blob/main/docs/i18n/pl.md">Polski</a> · <a href="https://github.com/happy-games/antigravity-lang/blob/main/docs/i18n/uk.md">Українська</a> · <a href="https://github.com/happy-games/antigravity-lang/blob/main/docs/i18n/nl.md">Nederlands</a> · <a href="https://github.com/happy-games/antigravity-lang/blob/main/docs/i18n/ar.md">العربية</a> · <a href="https://github.com/happy-games/antigravity-lang/blob/main/docs/i18n/hi.md">हिन्दी</a>
+</p>
+
 <p align="center">
   <strong>用熟悉的语言查找 Google Antigravity 菜单、按钮和设置</strong><br>
   Offline glossary for Windows, macOS and Linux · Optional Windows x64 language patch
@@ -19,7 +27,7 @@
 </p>
 
 <p align="center">
-  <a href="#downloads"><strong>下载 · Download</strong></a>　·　<a href="README.en.md">English</a>　·　
+  <a href="#downloads"><strong>下载 · Download</strong></a>　·　
   <a href="companion/desktop/README.md">使用指南</a>　·　
   <a href="companion/desktop/integrity/README-Verify.txt">校验文件</a>　·　
   <a href="https://github.com/happy-games/antigravity-lang/issues/new/choose"><strong>联系作者 · Feedback</strong></a>

@@ -1,6 +1,14 @@
 <p align="center"><img src="assets/logo.png" width="84" alt="Antigravity Lang"></p>
 <h1 align="center">Antigravity Lang</h1>
-<p align="center"><a href="README.md">简体中文</a> · <a href="https://github.com/happy-games/antigravity-lang/releases/latest">Releases</a> · <a href="https://github.com/happy-games/antigravity-lang/issues/new/choose">Feedback</a></p>
+
+<p align="center" dir="ltr">
+  <strong>English</strong> · <a href="https://github.com/happy-games/antigravity-lang/blob/main/README.md">简体中文</a> · <a href="https://github.com/happy-games/antigravity-lang/blob/main/docs/i18n/zh-TW.md">繁體中文</a> · <a href="https://github.com/happy-games/antigravity-lang/blob/main/docs/i18n/ja.md">日本語</a> · <a href="https://github.com/happy-games/antigravity-lang/blob/main/docs/i18n/ko.md">한국어</a><br>
+  <a href="https://github.com/happy-games/antigravity-lang/blob/main/docs/i18n/ru.md">Русский</a> · <a href="https://github.com/happy-games/antigravity-lang/blob/main/docs/i18n/es.md">Español</a> · <a href="https://github.com/happy-games/antigravity-lang/blob/main/docs/i18n/pt-BR.md">Português (Brasil)</a> · <a href="https://github.com/happy-games/antigravity-lang/blob/main/docs/i18n/de.md">Deutsch</a> · <a href="https://github.com/happy-games/antigravity-lang/blob/main/docs/i18n/fr.md">Français</a><br>
+  <a href="https://github.com/happy-games/antigravity-lang/blob/main/docs/i18n/vi.md">Tiếng Việt</a> · <a href="https://github.com/happy-games/antigravity-lang/blob/main/docs/i18n/tr.md">Türkçe</a> · <a href="https://github.com/happy-games/antigravity-lang/blob/main/docs/i18n/id.md">Bahasa Indonesia</a> · <a href="https://github.com/happy-games/antigravity-lang/blob/main/docs/i18n/it.md">Italiano</a> · <a href="https://github.com/happy-games/antigravity-lang/blob/main/docs/i18n/th.md">ไทย</a><br>
+  <a href="https://github.com/happy-games/antigravity-lang/blob/main/docs/i18n/pl.md">Polski</a> · <a href="https://github.com/happy-games/antigravity-lang/blob/main/docs/i18n/uk.md">Українська</a> · <a href="https://github.com/happy-games/antigravity-lang/blob/main/docs/i18n/nl.md">Nederlands</a> · <a href="https://github.com/happy-games/antigravity-lang/blob/main/docs/i18n/ar.md">العربية</a> · <a href="https://github.com/happy-games/antigravity-lang/blob/main/docs/i18n/hi.md">हिन्दी</a>
+</p>
+
+<p align="center"><a href="https://github.com/happy-games/antigravity-lang/releases/latest">Releases</a> · <a href="https://github.com/happy-games/antigravity-lang/issues/new/choose">Feedback</a></p>
 
 ## Look up a menu or button
 
